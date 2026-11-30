@@ -4,7 +4,7 @@
 - `budget_tokens: 60000`
 - `executor: cc-python`
 - `risk: normal`
-- 产出报告：`reports/RPT-EP02-CUT-REVIEW-20261130.md`
+- `output: reports/RPT-EP02-CUT-REVIEW-20261130.md`
 
 ## 背景
 
