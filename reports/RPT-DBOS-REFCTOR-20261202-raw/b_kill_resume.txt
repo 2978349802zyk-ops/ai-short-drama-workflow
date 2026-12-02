@@ -1,0 +1,43 @@
+=== 测试b: releases 写入中 kill 巡检进程 → 重启验证 DBOS 自动续跑 ===
+=== DATE: 2026-12-02 20:38:45 ===
+== [1] 启动 harness_A（发起 release:t_dbostest0001 工作流）
+== [2] 等 marker（= 进入 releases 写入步骤），最多 90s
+marker 出现于 2.0s，再等 3s 让 step3 确认在执行
+kill 前: workflow_status=PENDING, releases 含假卡=False
+== [3] 硬杀巡检进程（TerminateProcess, PID=39868）
+kill 后 rc=1; workflow_status=PENDING, releases 含假卡=False
+harness_A 遗留输出（应为空/无 workflow returned）:
+20:38:46 [    INFO] (dbos:_dbos.py:809) Initializing DBOS (v3.7.0)
+20:38:46 [    INFO] (dbos:_dbos.py:906) Executor ID: local
+20:38:46 [    INFO] (dbos:_dbos.py:907) Application version: 9e0b06564f017f7ff14bc4dd317d6017
+20:38:46 [    INFO] (dbos:_dbos.py:908) Application name: hermes_wf_inspect
+20:38:46 [    INFO] (dbos:_sys_db.py:963) Initializing DBOS system database with URL: sqlite:///C%3A/Users/admin/AppData/Local/hermes/scripts/hermes-wf/dbos_inspect.sqlite (schema: dbos)
+20:38:46 [    INFO] (dbos:_sys_db.py:967) Using SQLite as a system database. The SQLite system database is for development and testing. PostgreSQL is recommended for production use.
+20:38:46 [    INFO] (dbos:_dbos.py:1017) No workflows to recover from application version 9e0b06564f017f7ff14bc4dd317d6017
+20:38:46 [    INFO] (dbos:_dbos.py:1173) DBOS launched!
+20:38:46 [    INFO] (dbos:_dbos.py:1181) To view and manage workflows, connect to DBOS Conductor at: https://console.dbos.dev/self-host?appname=hermes_wf_inspect
+20:38:46 [    INFO] (dbos:_queue.py:1029) Listening to 0 queues:
+
+== [4] 重启：harness_B（新进程 _dbos_ensure → DBOS 自动 recovery）
+-- harness_B stdout --
+dbos_ready=True
+final_status=SUCCESS
+releases_entry={"released": true, "released_at": "2026-12-02T20:38:52", "estimate": 1000, "executor": "cc-python", "dispatch_mode": "detached", "dispatch_pid": -1, "dispatch_log": "TEST_HARNESS_NO_REAL_DISPATCH"}
+hook_calls={"unblock": 0, "dispatch": 0, "write_state": 1}
+HOOK_VERDICT=step1/step2未重跑(回放), step3重跑
+
+-- harness_B stderr --
+20:38:51 [    INFO] (dbos:_dbos.py:809) Initializing DBOS (v3.7.0)
+20:38:51 [    INFO] (dbos:_dbos.py:906) Executor ID: local
+20:38:51 [    INFO] (dbos:_dbos.py:907) Application version: 9e0b06564f017f7ff14bc4dd317d6017
+20:38:51 [    INFO] (dbos:_dbos.py:908) Application name: hermes_wf_inspect
+20:38:51 [    INFO] (dbos:_sys_db.py:963) Initializing DBOS system database with URL: sqlite:///C%3A/Users/admin/AppData/Local/hermes/scripts/hermes-wf/dbos_inspect.sqlite (schema: dbos)
+20:38:51 [    INFO] (dbos:_sys_db.py:967) Using SQLite as a system database. The SQLite system database is for development and testing. PostgreSQL is recommended for production use.
+20:38:51 [    INFO] (dbos:_dbos.py:1013) Recovering 1 workflows from application version 9e0b06564f017f7ff14bc4dd317d6017
+20:38:51 [    INFO] (dbos:_dbos.py:1173) DBOS launched!
+20:38:51 [    INFO] (dbos:_dbos.py:1181) To view and manage workflows, connect to DBOS Conductor at: https://console.dbos.dev/self-host?appname=hermes_wf_inspect
+20:38:51 [    INFO] (dbos:_queue.py:1029) Listening to 0 queues:
+
+-- harness_B rc=0 --
+== [5] 终态复核：workflow_status=SUCCESS, releases 含假卡=True
+=== DRIVER_EXIT: 0 ===

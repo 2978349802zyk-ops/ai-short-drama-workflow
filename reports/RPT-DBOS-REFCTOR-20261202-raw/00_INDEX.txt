@@ -1,0 +1,25 @@
+RPT-DBOS-REFCTOR-20261202 回归测试原始输出（卡 t_40a911dd，2026-12-02 20:36–20:39）
+
+三项测试全部通过，结论如下：
+
+a) a_dry_run.txt — python inspect_tick.py --dry-run
+   EXIT=0，checked=51，候选卡 25 张全部 skip 无误放行；
+   1 条异常为既有告警 t_03ac4e57 依赖倒挂（state_conflict），dry-run 只检不写、无任何写入。
+   注：?? reports/RPT-DBOS-REFCTOR-20261202-raw/ 即本目录，未提交属预期（repo-flow 按设计跳过拉取合并）。
+
+b) b_kill_resume.txt — releases 写入中途 kill 巡检进程 → 重启自动续跑
+   方法：假卡号 t_dbostest0001 走真实 _dbos_release_workflow，unblock/dispatch 两步打桩为
+   瞬时成功（不触真实看板/不真派单），step3(写 releases) 打桩为挂起窗口；
+   进程内 DBOS 3.7.0 真实初始化，workflow_id=release:t_dbostest0001。
+   kill 前: workflow_status=PENDING，releases 无假卡记录（无半条写入）。
+   TerminateProcess 硬杀 → 新进程 _dbos_ensure() → DBOS 日志 "Recovering 1 workflows"
+   → final_status=SUCCESS，releases 条目完整落盘（released_at=20:38:52），全程无人工补记。
+   回放证据（c_sqlite_steps_evidence.txt）：3 个 step 各仅 1 条 operation_outputs 记录，
+   step1/step2 时间戳为 kill 前(20:38:46) = checkpoint 回放未重跑；仅 step3 重执行(20:38:52)。
+   测试后已清理假卡 releases 条目（.state 恢复 22 条）。
+
+c) c_sqlite_verify.txt — dbos_inspect.sqlite 存在性与 workflow 记录
+   exists=True，241,664 字节；workflow_status 共 4 条记录、全部 SUCCESS、
+   均为 _dbos_release_workflow（3 条改造验证留存 t_DBOS_TEST_* + 1 条本轮测试 t_dbostest0001）。
+
+harness 脚本留存于看板工作区 dbos_test/（harness_A.py / harness_B.py / driver.py）。

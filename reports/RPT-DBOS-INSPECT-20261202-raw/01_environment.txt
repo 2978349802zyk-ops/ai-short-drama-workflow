@@ -1,0 +1,22 @@
+# C01 Python 环境 / dbos 安装状态
+采集时间: 2026-12-02T19:14:01
+
+$ python --version
+Python 3.14.7
+
+$ python -m pip --version
+pip 26.2.1 from C:\Users\admin\AppData\Local\hermes\installs\fbe9d9204499c638\environments\79855aec1a0e4170a5393ee4f57c7e42\venv\Lib\site-packages\pip (python 3.14)
+
+$ python -m pip show dbos
+Name: dbos
+Version: 3.7.0
+Summary: Ultra-lightweight durable execution in Python
+Home-page: 
+Author: 
+Author-email: "DBOS, Inc." <contact@dbos.dev>
+License: MIT
+Location: C:\Users\admin\AppData\Local\hermes\installs\fbe9d9204499c638\environments\79855aec1a0e4170a5393ee4f57c7e42\venv\Lib\site-packages
+Requires: click, croniter, psycopg, python-dateutil, pyyaml, sqlalchemy, typing-extensions
+Required-by: 
+
+结论要点: dbos 已装于 hermes Python venv（installs/fbe9d9204499c638/environments/79855aec...），尚未创建 dbos_inspect.sqlite（hermes-wf 目录无 *.sqlite 文件，2026-12-02 采集）。

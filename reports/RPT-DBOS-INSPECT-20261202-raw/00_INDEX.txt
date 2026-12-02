@@ -1,0 +1,42 @@
+# RPT-DBOS-INSPECT-20261202 原始检查数据索引
+采集时间: 2026-12-02T19:18:30
+采集人: kanban task t_003936de (profile ikun)，只读采集，未改任何被检对象
+
+## 检查对象与背景
+蓝图 BP-DBOS-INSPECT-20261202-v1: 巡检 inspect_tick.py 引入 DBOS 持久化执行（零新服务）前的现状基线巡检。
+巡检系统位置: C:/Users/admin/AppData/Local/hermes/scripts/hermes-wf
+看板 DB: C:/Users/admin/AppData/Local/hermes/kanban/boards/hermes-wf/kanban.db（89 张卡）
+放行台账: D:/Hermes环境准备/AI漫剧制作-sync/.state/blueprint_flow.json（processed 40 条 / releases 22 条，mtime 2026-12-02 19:00）
+
+## 文件清单（按检查项编号）
+- 01_environment.txt          C01 Python/pip/dbos 版本与安装位置
+- 02_scripts_inventory.txt    C02 关键脚本指纹（md5/size/mtime）+ 备份文件全清单
+- 03_cron_7d225dc62bec.txt    C03 cron 任务配置与最近 15 次输出
+- 04_inspect_log_tail.txt     C04 inspect.log 最近 150 行
+- 05_inspect_events.jsonl.txt C05 inspect_events.jsonl 全量
+- 06_watchdog.txt             C06 patrol_watchdog 状态（log + state json）
+- 07_state_files.txt          C07 hermes-wf 根目录无 .state/.json（实际台账在仓库 .state/，见 10）
+- 08_kanban_status.txt        C08 看板任务状态分布与 blocked 卡
+- 09_inspect_tick_structure.txt C09 inspect_tick.py 函数结构（AST）与状态路径字面量
+- 10_blueprint_flow_state.txt C10 放行台账全量 JSON + 状态分布
+- 11_anomaly_evidence.txt     C11 异常/告警证据（inspect.log 关键词命中行）
+- 12_dispatch_worker_evidence.txt C12 派单/worker/故障类证据 + task_runs 记录
+- 13_flags_and_pycompile.txt  C13 关键开关常量 + 四脚本 py_compile 全过（rc=0）
+- 14_config_env_masked.txt    C14 config.env 全文（TOKEN/KEY/SECRET 值脱敏）
+
+## 关键事实摘要
+1. dbos 3.7.0 已装于 hermes Python venv（Python 3.14.7 / pip 26.2.1）；hermes-wf 目录尚无 *.sqlite —— DBOS 改造未启动，本数据即改造前基线。
+2. cron 7d225dc62bec 存活，约每 4 分钟触发一次，最近输出 2026-12-02_18-56-40.md；巡检轮次 checked=51，持续报 anomalies=1（state_conflict）。
+3. 看板现状: done 50 / archived 38 / blocked 1；blocked 卡 t_c9cfa146（wb-proxy，2026-11-20 创建至今）即"worker 迭代用完卡 blocked 无人续跑"的存量实例。
+4. 三类故障证据: (a) 放行失败 releases 不回滚 → 台账 releases 段（10 号文件可核对状态值）；(b) 执行记录挂 running → task_runs 记录（12 号文件）；(c) worker 卡 blocked → 08/12 号文件 t_c9cfa146 + dispatch.log "持锁未释放跳过"行（2026-11-29 21:35-21:36 连续 4 轮跳过）。
+5. 外部依赖当前状态: SenMuse acc2/acc3/acc4 2026-12-02 19:00:49 全部 state=ready（此前 acc2 曾报 start_failed "此数据目录已有 API 服务运行"、acc3 TimeoutError）；repo-flow 19:00 快进成功无未推送提交；但当天 12:36-13:48 多次 git fetch 失败（TLS/代理 127.0.0.1 连接失败）——网络层不稳定证据。
+6. 关键开关: AUTO_RELEASE_ENABLED=True（真放行已开）、MODEL_TRIGGER_ENABLED=False、STUCK_MIN=15（watchdog）。
+7. 四个脚本 py_compile 全部 rc=0（2026-12-02 19:17 采集）。
+
+## 未覆盖项（明确标注）
+- 未做任何写操作验证（蓝图改造属于下游任务，本任务只读）。
+- inspect_events.jsonl 的 state_conflict 具体冲突内容在 05 号文件全量中，本索引未展开。
+
+## 事件种类统计（inspect_events.jsonl）
+kinds: {'state_conflict': 12, 'missing_output': 1, 'senmuse_not_ready': 9, 'repo_fetch_failed': 17, 'estimate_retry_exhausted': 1}
+最近 5 条事件: [{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-EDIT-20261202.md", "first_seen": 1796207070, "status": "new"}, {"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-EDIT-20261202.md", "first_seen": 1796207310, "status": "new"}, {"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-EDIT-20261202.md", "first_seen": 1796207550, "status": "new"}, {"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-EDIT-20261202.md", "first_seen": 1796207790, "status": "new"}, {"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-EDIT-20261202.md", "first_seen": 1796208031, "status": "new"}]

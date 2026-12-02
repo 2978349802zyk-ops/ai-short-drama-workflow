@@ -1,0 +1,5 @@
+# C07 巡检状态文件（hermes-wf 根目录）
+采集时间: 2026-12-02T19:14
+
+检查结果: hermes-wf 根目录下没有任何 .state/.json 状态文件（os.listdir 过滤 .state/.json 后缀为空）。
+巡检的真实状态载体在别处: 放行台账 = D:/Hermes环境准备/AI漫剧制作-sync/.state/blueprint_flow.json（见 10 号文件），运行日志状态 = logs/dispatch_state.json（见 12 号文件）。

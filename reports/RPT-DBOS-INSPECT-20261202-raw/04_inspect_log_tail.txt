@@ -1,0 +1,155 @@
+# C04 inspect.log 最近 150 行
+采集时间: 2026-12-02T19:14:12
+
+总行数 561
+
+[repo-flow] 2026-12-02T10:30:24 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": false, "ahead": null, "push_ok": null, "push_message": "", "message": "fetch 失败: fatal: unable to access 'https://github.com/2978349802zyk-ops/ai-short-drama-workflow.git/': Failed to connect to github.com port 443 via 127.0.0.1 after 2072 ms: Could not connect to server"}
+[inspect] 2026-12-02T10:30:24 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T10:31:37 instance=acc2 port=47832 state=unknown action=started
+[senmuse-watch] 2026-12-02T10:31:37 instance=acc3 port=47833 state=unknown action=started
+[senmuse-watch] 2026-12-02T10:31:37 instance=acc4 port=47834 state=unknown action=started
+[repo-flow] 2026-12-02T11:00:54 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 1, "push_ok": true, "push_message": "已推送 1 个提交", "message": "快进成功"}
+[inspect] 2026-12-02T11:00:54 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T11:01:53 instance=acc2 port=47832 state=unknown action=started
+[senmuse-watch] 2026-12-02T11:01:53 instance=acc3 port=47833 state=unknown action=started
+[senmuse-watch] 2026-12-02T11:01:53 instance=acc4 port=47834 state=unknown action=started
+[repo-flow] 2026-12-02T11:15:29 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T11:15:29 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T11:22:32 instance=acc2 port=47832 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T11:22:32 instance=acc3 port=47833 state=error action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=error
+[senmuse-watch] 2026-12-02T11:22:32 instance=acc4 port=47834 state=unknown action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck=TimeoutError: timed out
+[repo-flow] 2026-12-02T11:26:41 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T11:26:41 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T11:29:34 instance=acc2 port=47832 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T11:29:34 instance=acc3 port=47833 state=error action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=error
+[senmuse-watch] 2026-12-02T11:29:34 instance=acc4 port=47834 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[repo-flow] 2026-12-02T11:33:41 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T11:33:41 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T11:36:34 instance=acc2 port=47832 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T11:36:34 instance=acc3 port=47833 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T11:36:34 instance=acc4 port=47834 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[repo-flow] 2026-12-02T11:40:41 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T11:40:41 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T11:43:34 instance=acc2 port=47832 state=unknown action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck=TimeoutError: timed out
+[senmuse-watch] 2026-12-02T11:43:34 instance=acc3 port=47833 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T11:43:34 instance=acc4 port=47834 state=unknown action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck=TimeoutError: timed out
+[repo-flow] 2026-12-02T11:47:41 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T11:47:41 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T11:47:44 instance=acc2 port=47832 state=unknown action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck=TimeoutError: timed out
+[senmuse-watch] 2026-12-02T11:47:44 instance=acc3 port=47833 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T11:47:44 instance=acc4 port=47834 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[repo-flow] 2026-12-02T11:51:41 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T11:51:41 board=hermes-wf checked=51 anomalies=1 fresh=1 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T11:51:45 instance=acc2 port=47832 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T11:51:45 instance=acc3 port=47833 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T11:51:45 instance=acc4 port=47834 state=error action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=error
+[repo-flow] 2026-12-02T11:56:50 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": false, "ahead": null, "push_ok": null, "push_message": "", "message": "fetch 失败: fatal: unable to access 'https://github.com/2978349802zyk-ops/ai-short-drama-workflow.git/': Failed to connect to github.com port 443 via 127.0.0.1 after 2086 ms: Could not connect to server"}
+[inspect] 2026-12-02T11:56:50 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T11:56:53 instance=acc2 port=47832 state=unknown action=started
+[senmuse-watch] 2026-12-02T11:56:53 instance=acc3 port=47833 state=unknown action=started
+[senmuse-watch] 2026-12-02T11:56:53 instance=acc4 port=47834 state=unknown action=started
+[repo-flow] 2026-12-02T12:36:06 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": false, "ahead": null, "push_ok": null, "push_message": "", "message": "fetch 失败: fatal: unable to access 'https://github.com/2978349802zyk-ops/ai-short-drama-workflow.git/': TLS connect error: error:0A000126:SSL routines::unexpected eof while reading"}
+[inspect] 2026-12-02T12:36:06 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T12:36:14 instance=acc2 port=47832 state=unknown action=started
+[senmuse-watch] 2026-12-02T12:36:14 instance=acc3 port=47833 state=unknown action=started
+[senmuse-watch] 2026-12-02T12:36:14 instance=acc4 port=47834 state=unknown action=started
+[repo-flow] 2026-12-02T13:27:50 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": false, "ahead": null, "push_ok": null, "push_message": "", "message": "fetch 失败: fatal: unable to access 'https://github.com/2978349802zyk-ops/ai-short-drama-workflow.git/': Failed to connect to github.com port 443 via 127.0.0.1 after 2113 ms: Could not connect to server"}
+[inspect] 2026-12-02T13:27:50 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T13:28:34 instance=acc2 port=47832 state=unknown action=start_failed detail={"ok":true,"service":"senmuse-api","url":"http://127.0.0.1:47832","mcp":"http://127.0.0.1:47832/mcp","tokenFile":"D:\\senmuse\\.senmuse-api-2\\api-token","provider":"muse"} | {"ok":true,"service":"senmuse-api","url":"http://127.0.0.1:47832","mcp":"http://127.0.0.1:47832/mcp","tokenFile":"D:\\senmuse
+[senmuse-watch] 2026-12-02T13:28:34 instance=acc3 port=47833 state=unknown action=started
+[senmuse-watch] 2026-12-02T13:28:34 instance=acc4 port=47834 state=unknown action=started
+[repo-flow] 2026-12-02T13:48:39 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": false, "ahead": null, "push_ok": null, "push_message": "", "message": "fetch 失败: fatal: unable to access 'https://github.com/2978349802zyk-ops/ai-short-drama-workflow.git/': Failed to connect to github.com port 443 via 127.0.0.1 after 2016 ms: Could not connect to server"}
+[inspect] 2026-12-02T13:48:39 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T13:48:42 instance=acc2 port=47832 state=unknown action=start_failed detail={"ok":true,"service":"senmuse-api","url":"http://127.0.0.1:47832","mcp":"http://127.0.0.1:47832/mcp","tokenFile":"D:\\senmuse\\.senmuse-api-2\\api-token","provider":"muse"} | {"ok":false,"error":"此数据目录已有 API 服务运行，不能同时启动第二个服务"} | {"ok":false,"error":"此数据目录已有 API 服务运行，不能同时启动第二个服务"}
+[senmuse-watch] 2026-12-02T13:48:42 instance=acc3 port=47833 state=unknown action=started
+[senmuse-watch] 2026-12-02T13:48:42 instance=acc4 port=47834 state=unknown action=started
+[repo-flow] 2026-12-02T16:27:24 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T16:27:24 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T16:27:29 instance=acc2 port=47832 state=unknown action=started
+[senmuse-watch] 2026-12-02T16:27:29 instance=acc3 port=47833 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T16:27:29 instance=acc4 port=47834 state=ready action=ok
+[repo-flow] 2026-12-02T17:05:30 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T17:05:30 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T17:06:12 instance=acc2 port=47832 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T17:06:12 instance=acc3 port=47833 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T17:06:12 instance=acc4 port=47834 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[repo-flow] 2026-12-02T17:30:30 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T17:30:30 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T17:30:33 instance=acc2 port=47832 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T17:30:33 instance=acc3 port=47833 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T17:30:33 instance=acc4 port=47834 state=ready action=ok
+[repo-flow] 2026-12-02T17:34:29 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T17:34:29 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T17:34:32 instance=acc2 port=47832 state=ready action=ok
+[senmuse-watch] 2026-12-02T17:34:32 instance=acc3 port=47833 state=ready action=ok
+[senmuse-watch] 2026-12-02T17:34:32 instance=acc4 port=47834 state=ready action=ok
+[repo-flow] 2026-12-02T17:38:30 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T17:38:30 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T17:38:56 instance=acc2 port=47832 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T17:38:56 instance=acc3 port=47833 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T17:38:56 instance=acc4 port=47834 state=ready action=ok
+[repo-flow] 2026-12-02T18:00:29 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T18:00:29 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T18:00:32 instance=acc2 port=47832 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T18:00:32 instance=acc3 port=47833 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T18:00:32 instance=acc4 port=47834 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[repo-flow] 2026-12-02T18:04:30 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T18:04:30 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T18:04:32 instance=acc2 port=47832 state=ready action=ok
+[senmuse-watch] 2026-12-02T18:04:32 instance=acc3 port=47833 state=ready action=ok
+[senmuse-watch] 2026-12-02T18:04:32 instance=acc4 port=47834 state=ready action=ok
+[repo-flow] 2026-12-02T18:08:30 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T18:08:30 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T18:08:31 instance=acc2 port=47832 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T18:08:31 instance=acc3 port=47833 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T18:08:31 instance=acc4 port=47834 state=ready action=ok
+[repo-flow] 2026-12-02T18:12:30 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T18:12:30 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T18:12:31 instance=acc2 port=47832 state=ready action=ok
+[senmuse-watch] 2026-12-02T18:12:31 instance=acc3 port=47833 state=ready action=ok
+[senmuse-watch] 2026-12-02T18:12:31 instance=acc4 port=47834 state=ready action=ok
+[repo-flow] 2026-12-02T18:16:29 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T18:16:29 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T18:16:32 instance=acc2 port=47832 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T18:16:32 instance=acc3 port=47833 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T18:16:32 instance=acc4 port=47834 state=ready action=ok
+[repo-flow] 2026-12-02T18:20:29 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T18:20:29 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T18:20:31 instance=acc2 port=47832 state=ready action=ok
+[senmuse-watch] 2026-12-02T18:20:31 instance=acc3 port=47833 state=ready action=ok
+[senmuse-watch] 2026-12-02T18:20:31 instance=acc4 port=47834 state=ready action=ok
+[repo-flow] 2026-12-02T18:24:30 board=hermes-wf {"dirty": true, "conflicts": false, "ff_ok": false, "ahead": null, "push_ok": null, "push_message": "", "message": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-EDIT-20261202.md"}
+[inspect] 2026-12-02T18:24:30 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T18:24:30 instance=acc2 port=47832 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T18:24:30 instance=acc3 port=47833 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T18:24:30 instance=acc4 port=47834 state=ready action=ok
+[repo-flow] 2026-12-02T18:28:29 board=hermes-wf {"dirty": true, "conflicts": false, "ff_ok": false, "ahead": null, "push_ok": null, "push_message": "", "message": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-EDIT-20261202.md"}
+[inspect] 2026-12-02T18:28:29 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T18:28:30 instance=acc2 port=47832 state=ready action=ok
+[senmuse-watch] 2026-12-02T18:28:30 instance=acc3 port=47833 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T18:28:30 instance=acc4 port=47834 state=ready action=ok
+[repo-flow] 2026-12-02T18:32:30 board=hermes-wf {"dirty": true, "conflicts": false, "ff_ok": false, "ahead": null, "push_ok": null, "push_message": "", "message": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-EDIT-20261202.md"}
+[inspect] 2026-12-02T18:32:30 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T18:32:30 instance=acc2 port=47832 state=ready action=ok
+[senmuse-watch] 2026-12-02T18:32:30 instance=acc3 port=47833 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T18:32:30 instance=acc4 port=47834 state=ready action=ok
+[repo-flow] 2026-12-02T18:36:29 board=hermes-wf {"dirty": true, "conflicts": false, "ff_ok": false, "ahead": null, "push_ok": null, "push_message": "", "message": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-EDIT-20261202.md"}
+[inspect] 2026-12-02T18:36:29 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T18:36:30 instance=acc2 port=47832 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T18:36:30 instance=acc3 port=47833 state=ready action=ok
+[senmuse-watch] 2026-12-02T18:36:30 instance=acc4 port=47834 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[repo-flow] 2026-12-02T18:40:30 board=hermes-wf {"dirty": true, "conflicts": false, "ff_ok": false, "ahead": null, "push_ok": null, "push_message": "", "message": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-EDIT-20261202.md"}
+[inspect] 2026-12-02T18:40:30 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T18:40:31 instance=acc2 port=47832 state=ready action=ok
+[senmuse-watch] 2026-12-02T18:40:31 instance=acc3 port=47833 state=error action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=error
+[senmuse-watch] 2026-12-02T18:40:31 instance=acc4 port=47834 state=ready action=ok
+[repo-flow] 2026-12-02T18:44:30 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 1, "push_ok": true, "push_message": "已推送 1 个提交", "message": "快进成功"}
+[inspect] 2026-12-02T18:44:30 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T18:44:52 instance=acc2 port=47832 state=ready action=ok
+[senmuse-watch] 2026-12-02T18:44:52 instance=acc3 port=47833 state=ready action=ok
+[senmuse-watch] 2026-12-02T18:44:52 instance=acc4 port=47834 state=ready action=ok
+[repo-flow] 2026-12-02T19:00:29 board=hermes-wf {"dirty": false, "conflicts": false, "ff_ok": true, "ahead": 0, "push_ok": null, "push_message": "无未推送提交", "message": "快进成功"}
+[inspect] 2026-12-02T19:00:29 board=hermes-wf checked=51 anomalies=1 fresh=0 kinds=['state_conflict']
+[senmuse-watch] 2026-12-02T19:00:49 instance=acc2 port=47832 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T19:00:49 instance=acc3 port=47833 state=ready action=woken detail=TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=ready
+[senmuse-watch] 2026-12-02T19:00:49 instance=acc4 port=47834 state=ready action=ok

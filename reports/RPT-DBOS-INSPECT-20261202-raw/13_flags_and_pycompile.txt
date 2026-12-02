@@ -1,0 +1,32 @@
+# C13 关键开关常量与 py_compile 基线
+采集时间: 2026-12-02T19:17:29
+
+== inspect_tick.py ==
+{
+ "SENMUSE_WAKE_TIMEOUT": "15       # POST /v1/wake 超时（秒）：原 120s×3 实例会把单轮拖到十几分钟，触发调度重叠/孤立 execution",
+ "MODEL_TRIGGER_ENABLED": "False   # 模型触发开关：默认关，等正式任务跑通再开",
+ "LOG_DIR": "os.path.join(WF_DIR, \"inspect_logs\")",
+ "FLOW_DIRS": "(\"blueprints\", \"reports\", \"reviews\", \"finals\", \".state\")",
+ "SENMUSE_STATUS_TIMEOUT": "5   # GET /v1/status 超时（秒），本机回环 5s 充足；失败不重试"
+}
+
+== auto_release.py ==
+{
+ "AUTO_RELEASE_ENABLED": "True    # 自动放行总开关：用户 2026-11-27 批准启用真放行",
+ "RELEASE_ENABLED_NOTE": "\"按元数据门禁全自动放行（无卡号白名单）\"",
+ "_WF_DIR": "\"C:/Users/admin/AppData/Local/hermes/scripts/hermes-wf\""
+}
+
+== blueprint_dispatch.py ==
+{
+ "BLUEPRINTS_DIR": "os.path.join(REPO_DEFAULT, \"blueprints\")",
+ "FLOW_DIR_PREFIX": "(\"reports/\", \"reviews/\", \"finals/\")",
+ "RETRY_MAX": "3"
+}
+
+== patrol_watchdog.py ==
+{
+ "STUCK_MIN": "15"
+}
+
+py_compile 结果: inspect_tick.py / auto_release.py / blueprint_dispatch.py / patrol_watchdog.py 全部 rc=0（见上方终端输出时间戳）

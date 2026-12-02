@@ -1,0 +1,70 @@
+# C09 inspect_tick.py 结构（34203B, mtime 2026-12-01 21:24）
+采集时间: 2026-12-02T19:14:28
+
+函数清单:
+now_epoch (line 62)
+db_uri (line 65)
+parse_declared_outputs (line 69)
+load_events (line 88)
+event_active (line 104)
+check_all (line 116)
+_git (line 204)
+repo_flow_scan (line 219)
+auto_release_hook (line 297)
+_senmuse_port_listening (line 355)
+_senmuse_start_serve (line 365)
+_senmuse_serve_log_tail (line 390)
+_senmuse_status (line 400)
+_senmuse_has_active_jobs (line 418)
+_senmuse_wake (line 435)
+senmuse_watch (line 458)
+_senmuse_assert_ready (line 536)
+_run_lock_acquire (line 558)
+main (line 583)
+_main_impl (line 600)
+add (line 147)
+
+state/json/sqlite 路径字面量:
+
+        return summary
+
+    # 遍历 .state 里所有已建卡条目（有 card_id 且状态为 card_created_blocked）
+    state = _autorelease._load_release_state()
+    processed = state.get(
+ + json.dumps(fr_payload, ensure_ascii=False)
+        # fetch/ff 失败 -> 走现有 anomaly 通道（inspect_events.jsonl），与检查异常同格式
+        rf_anom = None
+        if fr.get(
+.join(missing[:3]))
+
+        # ⑤ 状态变化（与上轮快照比，running 卡住）——本轮无上轮快照时跳过
+        # 由调用方结合 inspect_state.json 判定，这里只记录当前状态。
+
+    return snap, anomalies
+
+# ---- 仓库文件流（发现 + 安全快进）-------------------------------------------
+REPO_DEFAULT = 
+.state
+hermes-wf 巡检脚本（第十一步）。
+
+只读 kanban.db（mode=ro），做五项确定性检查，不调模型、不派单、不改卡状态。
+无异常：只写 inspect.log，静默退出。有异常：写 inspect_events.jsonl（去重）。
+模型层与通知层本版只留接口，开关默认关闭（MODEL_TRIGGER_ENABLED=False）。
+
+用法：
+    python inspect_tick.py --dry-run          # 只读 + 打印检查结果，不写任何文件
+    python inspect_tick.py                    # 正式巡检：写 inspect.log / inspect_events.jsonl
+    python inspect_tick.py --board <name>     # 指定看板（默认 hermes-wf）
+
+inspect_events.jsonl
+state.json
+巡检末尾的真放行接入点（v1/v2 全门禁，无卡号白名单）。
+
+    开关 AUTO_RELEASE_ENABLED：False 时跳过；True 时遍历 .state 里所有已建卡条目，
+    逐张按 decide_release 全门禁（含实时 blocked 状态 + 幂等）复查，通过才 unblock+dispatch。
+    卡片元数据与估算取自 .state/blueprint_flow.json（由 blueprint_dispatch 写入）。
+    返回摘要 dict。
+    
+无待放行卡（.state 无 card_created_blocked 条目）
+读实例 state.json，判断有无 running/queued/pending 活跃任务。
+    有活跃任务时不做 wake（避免打断正在生成的任务）；读失败按

@@ -1,0 +1,46 @@
+# C06 patrol_watchdog 状态
+采集时间: 2026-12-02T19:14:12
+
+watchdog_state.json:
+{"restarts": [1796201221.1615162, 1796201521.1175594, 1796201821.1083963]}
+
+watchdog.log 全文:
+2026-12-02T16:27:50 check status=running exec_age=0.4min round_age=0.4min proc_alive=False
+2026-12-02T16:32:02 check status=running exec_age=4.6min round_age=4.6min proc_alive=False
+2026-12-02T16:37:01 check status=running exec_age=9.6min round_age=9.6min proc_alive=False
+2026-12-02T16:42:01 check status=running exec_age=14.6min round_age=14.6min proc_alive=False
+2026-12-02T16:47:01 check status=running exec_age=19.6min round_age=19.6min proc_alive=False
+2026-12-02T16:47:01 STUCK detected -> restarting gateway
+2026-12-02T16:47:35 gateway restart rc=0 tail=
+2026-12-02T16:52:01 check status=running exec_age=24.6min round_age=24.6min proc_alive=False
+2026-12-02T16:52:01 STUCK detected -> restarting gateway
+2026-12-02T16:52:34 gateway restart rc=0 tail=
+2026-12-02T16:57:01 check status=running exec_age=29.6min round_age=29.6min proc_alive=False
+2026-12-02T16:57:01 STUCK detected -> restarting gateway
+2026-12-02T16:58:01 gateway restart rc=0 tail=
+2026-12-02T17:02:01 check status=running exec_age=34.6min round_age=34.6min proc_alive=False
+2026-12-02T17:02:01 skip: restart cap reached (3/hour)
+2026-12-02T17:07:01 check status=running exec_age=1.5min round_age=1.5min proc_alive=False
+2026-12-02T17:12:01 check status=running exec_age=6.5min round_age=6.5min proc_alive=False
+2026-12-02T17:17:01 check status=running exec_age=11.5min round_age=11.5min proc_alive=False
+2026-12-02T17:22:01 check status=running exec_age=16.5min round_age=16.5min proc_alive=False
+2026-12-02T17:22:01 skip: restart cap reached (3/hour)
+2026-12-02T17:27:01 check status=running exec_age=21.5min round_age=21.5min proc_alive=False
+2026-12-02T17:27:01 skip: restart cap reached (3/hour)
+2026-12-02T17:31:30 check status=completed exec_age=1.0min round_age=1.0min proc_alive=False
+2026-12-02T17:32:01 check status=completed exec_age=1.5min round_age=1.5min proc_alive=False
+2026-12-02T17:37:00 check status=completed exec_age=2.5min round_age=2.5min proc_alive=False
+2026-12-02T17:42:00 check status=running exec_age=3.5min round_age=3.5min proc_alive=False
+2026-12-02T17:47:00 check status=running exec_age=8.5min round_age=8.5min proc_alive=False
+2026-12-02T17:52:00 check status=running exec_age=13.5min round_age=13.5min proc_alive=False
+2026-12-02T17:57:00 check status=completed exec_age=18.5min round_age=18.5min proc_alive=False
+2026-12-02T18:02:00 check status=completed exec_age=1.5min round_age=1.5min proc_alive=False
+2026-12-02T18:07:00 check status=completed exec_age=2.5min round_age=2.5min proc_alive=False
+2026-12-02T18:12:00 check status=completed exec_age=3.5min round_age=3.5min proc_alive=False
+2026-12-02T18:17:01 check status=completed exec_age=0.5min round_age=0.5min proc_alive=False
+2026-12-02T18:22:00 check status=completed exec_age=1.5min round_age=1.5min proc_alive=False
+2026-12-02T18:27:00 check status=completed exec_age=2.5min round_age=2.5min proc_alive=False
+2026-12-02T18:32:00 check status=completed exec_age=3.5min round_age=3.5min proc_alive=False
+2026-12-02T18:37:00 check status=completed exec_age=0.5min round_age=0.5min proc_alive=False
+2026-12-02T18:42:00 check status=completed exec_age=1.5min round_age=1.5min proc_alive=False
+

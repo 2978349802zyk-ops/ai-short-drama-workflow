@@ -1,0 +1,14 @@
+=== 测试c: dbos_inspect.sqlite 存在性与 workflow 记录验证 ===
+=== DATE: 2026-12-02 20:39:16 ===
+exists=True size=241664 bytes
+tables: ['application_versions', 'dbos_migrations', 'external_objects', 'notifications', 'operation_outputs', 'queues', 'streams', 'workflow_events', 'workflow_events_history', 'workflow_input', 'workflow_output', 'workflow_schedules', 'workflow_status']
+workflow_status 列: ['workflow_uuid', 'status', 'name', 'authenticated_user', 'assumed_role', 'authenticated_roles', 'request', 'output', 'error', 'executor_id', 'created_at', 'updated_at', 'application_version', 'application_id', 'class_name', 'config_name', 'recovery_attempts', 'queue_name', 'workflow_timeout_ms', 'workflow_deadline_epoch_ms', 'inputs', 'started_at_epoch_ms', 'deduplication_id', 'priority', 'queue_partition_key', 'forked_from', 'owner_xid', 'parent_workflow_id', 'serialization', 'delay_until_epoch_ms', 'was_forked_from', 'rate_limited', 'completed_at', 'attributes', 'schedule_name', 'debounce_deadline_epoch_ms', 'is_debounced', 'application_name', 'creator_xid', 'suspend_key', 'archive_pending', 'result_waiter_ids']
+workflow 记录总数: 4
+按状态分布: {'SUCCESS': 4}
+最近 8 条（状态/名称/ID）:
+   ('SUCCESS', '_dbos_release_workflow', 'release:t_dbostest0001')
+   ('SUCCESS', '_dbos_release_workflow', 'release:t_DBOS_TEST_KILL2')
+   ('SUCCESS', '_dbos_release_workflow', 'release:t_DBOS_TEST_KILL')
+   ('SUCCESS', '_dbos_release_workflow', 'release:t_DBOS_TEST_NORMAL')
+
+本轮测试记录 release:t_dbostest0001: [('SUCCESS', '_dbos_release_workflow')]

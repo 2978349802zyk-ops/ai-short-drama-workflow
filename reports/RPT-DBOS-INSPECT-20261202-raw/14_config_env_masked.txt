@@ -1,0 +1,117 @@
+# C14 hermes-wf config.env（含 TOKEN/KEY/SECRET 的值已脱敏，只留键名与长度）
+采集时间: 2026-12-02T19:17:59
+
+# =============================================================================
+#  自动化工作流 · 配置文件
+# -----------------------------------------------------------------------------
+#  这是整套东西里【唯一需要你改的文件】。
+#  改完不用重装 —— 每个脚本每次运行都会重新读它。
+# =============================================================================
+
+# ── 1. 看板 ──────────────────────────────────────────────────────────────────
+# 一个看板 = 一个项目 / 一条工作流。首次安装会自动建。
+WF_BOARD="hermes-wf"
+
+# 多板派单：每个项目一块板，各自的工作目录（推荐，别再把不同项目混在一块板）
+# 格式：板名=工作目录，多项用 ; 分隔。第一项同时作为「主板」。
+#   为什么必须写目录：产出校验按工作目录的 git 快照判定，目录错了会把正常交付判成零产出。
+WF_BOARD_REPOS="hermes-wf=D:/hermes自动化/自动化;shortvideo=D:/hermes自动化/自动化;wx-wechat=D:/微信ai回复;auto-loop=D:/Hermes环境准备/AI漫剧制作-sync"
+
+# ── 2. 代码仓库 ──────────────────────────────────────────────────────────────
+# 子员工干活的 git 仓库根目录。必须是 git 仓库：
+# 产出校验靠 git 判定「这次派单到底有没有产出」。
+WF_REPO="D:/hermes自动化/自动化"
+
+# ── 3. 子员工前缀 ────────────────────────────────────────────────────────────
+# 只派给 assignee 以此前缀开头的卡。
+# 这个前缀是【防抢单】的关键：Hermes 网关的自动派发按 profile 名匹配，
+# 前缀错开之后它就永远不会碰你的卡。
+WF_AGENT_PREFIX="cc-"
+
+# ── 4. 并发与节流 ────────────────────────────────────────────────────────────
+# 蜂群并行上限。本机子员工跑的是本地 qwen3:8b（单实例推理），
+# 并发调高只会互相排队变慢；换成云端 API 后再提到 6-8。
+WF_MAX_CONCURRENT="4"
+# 同一个子员工同时最多几张卡（防同角色并发改同一批文件）。
+WF_MAX_PER_AGENT="1"
+# 同一张卡派出去后多少秒内不重派（claim 有延迟，防刷屏）。
+WF_COOLDOWN_SECONDS="300"
+# 一张卡连续派几次还没进 running 就熔断跳过，交人工。
+WF_FAIL_FUSE="3"
+# 哨兵轮询间隔（秒）。cron 最小粒度是 1 分钟，这里写 ≤60 即可。
+WF_POLL_SECONDS="30"
+
+# ── 5. 子员工工作目录（相对仓库根）──────────────────────────────────────────
+# 格式：子员工名=子目录   多项用逗号分隔。没列出的 = 仓库根。
+# 作用：把不同角色的改动限制在互斥的目录里，这是并行不死锁的第 1 道保障。
+# ⚠️ 请按你的仓库实际结构改这两行，否则所有子员工都在仓库根干活、会互相覆盖。
+# 角色分工见同目录 TEAM.md；cc-pm / cc-review 故意不映射 —— 它们要读写跨域内容，
+# 只有「写代码的角色」才需要独占目录。
+WF_AGENT_DIRS="cc-front=frontend,cc-backend=backend,cc-mini=miniprogram,cc-dba=db,cc-python=python,cc-ui=ui"
+
+# ── 6. 派单参数 ──────────────────────────────────────────────────────────────
+# ⚠️ 工具名必须与【本机 Claude Code 实际暴露的工具名】一致：
+#    Windows 上执行命令的工具叫 PowerShell（不是 Bash），写 Bash 会被静默丢弃，
+#    子员工于是只剩读写文件工具 → 不能 git、不能自测 → 只能编输出。
+#    先自检：claude --output-format stream-json --verbose -p hi | grep -o '"tools":\[[^]]*\]'
+#    另外：--allowedTools 用逗号分隔、整体作为一个参数（不要拆成多个 argv）。
+WF_CLAUDE_ARGS="--allowedTools PowerShell,Read,Write,Edit,Grep,Glob,Skill,WebSearch,mcp__playwright__*"
+# 子员工用的模型。留空 = 用 Claude Code 默认。
+WF_CLAUDE_MODEL=""
+# 按角色指定模型（不同 agent 用不同模型）。格式：agent=模型名，逗号分隔。
+# 例："cc-pm=deepseek-chat,cc-backend=glm-4.6,cc-front=qwen3:8b"
+# 只覆盖模型名；请求打到哪个端点仍由 ~/.claude/settings.json 的
+# ANTHROPIC_BASE_URL 决定（要换端点请用 ccswitch 或按角色设环境变量）。
+# 未列出的角色 = WF_CLAUDE_MODEL，再空 = Claude Code 默认。
+WF_AGENT_MODELS="cc-pm=group/free,cc-review=lobster/glm-5.3-flashx"
+# claude 执行器主模型过载/限流时的备用（--fallback-model）；脚本默认 group/free。
+# 2026-11-27：group/free 与 cc-pm/cc-review 主模型同模型，无降级意义；改选 3425 上真实存在、支持 tool-calling 且不同于主模型的 deepseek-v4-pro。
+# 注：CF 模型只在 31415，claude 走 3425 看不到，不能作 claude 备用。
+WF_FALLBACK_MODEL="lobster/deepseek-v4-pro"
+# ⚠️ 不要删：Claude Code 默认 2048，长报告会被截断并崩掉。
+WF_MAX_OUTPUT_TOKENS=<MASKED len=6>
+# 单个子员工的墙钟上限（秒）。到点 SIGTERM→SIGKILL，按失败 block。
+# 本地小模型会空转十几分钟不提交；没有这个上限卡会永远停在 running。
+WF_WORKER_TIMEOUT="1800"
+
+# ── 7. 产出校验 ──────────────────────────────────────────────────────────────
+# 卡【标题】命中这些词 → 视为「只产出报告、不产生提交」的验证型卡，零产出合法。
+# ⚠️ 只匹配标题、不匹配正文 —— 修复卡的正文里天然含「验收」「只读」等词，
+#    连正文一起匹配会把修复卡误判成验证型卡，从而放过零产出。
+WF_VERIFY_KEYWORDS=<MASKED len=33>
+# 交付物必须是【提交】而不是【磁盘上多个文件】：1 = HEAD 没动就算未交付（默认，推荐）。
+# 事故背景：子员工写了个空壳没 commit，报告里编造 `commit 3a2b4c1` 和行数，旧判据
+# 只看「工作区指纹变了」⇒ 假 done。设 0 才退回旧行为（工作区有变化也算产出）。
+WF_REQUIRE_COMMIT="1"
+
+# ── 8. 工具路径（留空 = 自动探测。探测出错时才需要手填）────────────────────
+WF_BASH=""
+WF_PYTHON="/c/Users/admin/AppData/Local/hermes/installs/fbe9d9204499c638/environments/21bf087180d347d7b04ae815977363e6/venv/Scripts/python"
+WF_HERMES=""
+
+# ── 9. 多执行器（并行提速）─────────────────────────────────────────────────
+# 同一张看板可以有多个执行引擎：claude = Claude Code CLI，hermes = Hermes 自身。
+# 格式：agent=执行器，逗号分隔。未列出的 = claude。
+# cc-codex 已挂起（2026-12-01，免费账号接不了 Codex 通道，group/free 接不到本地 magpie；代码活由 cc-python/cc-opencode 顶）
+WF_AGENT_EXECUTORS="cc-hermes=hermes,cc-opencode=opencode,cc-python=hermes,cc-ai-junshi=hermes"
+# hermes 执行器用的模型（走本机 magpie 代理）
+# 2026-11-16 升级：group/main → auto/qwen3.8-max（原创计数题实测：deepseek 系答错196，qwen答对156）
+# 回退见同目录 rollback_claude_qwen.sh
+WF_HERMES_PROVIDER="magpie"
+WF_HERMES_MODEL="lobster/deepseek-v4-pro"
+WF_HERMES_MAX_TURNS="40"
+
+# 拆卡纪律：单卡文件域上限（超过直接 block，要求拆卡）
+WF_MAX_FILES_PER_CARD="3"
+# 派单互斥：cron tick 与手动 --once 共用一把本地锁（logs/.dispatch.lock）
+#   TTL 到点自动回收僵尸锁；WAIT 是抢锁时最长等多久（等不到就本轮跳过）
+WF_DISPATCH_LOCK_TTL="300"
+WF_DISPATCH_LOCK_WAIT="15"
+# 分流：每个角色自己的并发额度
+WF_AGENT_CONCURRENCY="cc-hermes=2,cc-opencode=2"
+
+# OpenCode / Codex 执行器
+# 2026-11-16 升级：cc-opencode 从 wb/deepseek-v4-pro(7863老DeepSeek) → magpie/lobster/qwen3.8-max（实测答对156）
+WF_OPENCODE_MODEL="group/group"
+# gpt-5-codex 是 OpenAI 官方模型，本就比 DeepSeek 强且接不了本地 magpie，保持不动
+WF_CODEX_MODEL="gpt-5-codex"

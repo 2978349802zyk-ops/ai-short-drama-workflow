@@ -1,0 +1,44 @@
+# C05 inspect_events.jsonl 全量
+采集时间: 2026-12-02T19:14:12
+
+{"task_id": "t_c05654e2", "kind": "state_conflict", "detail": "blocked 但无 block_kind 且无 BLOCKED comment", "first_seen": 1795700902, "status": "new"}
+{"task_id": "t_03ac4e57", "kind": "state_conflict", "detail": "子卡 done 但父卡未 done（依赖倒挂）", "first_seen": 1795700902, "status": "new"}
+{"task_id": "t_a8eefbdf", "kind": "state_conflict", "detail": "blocked 但无 block_kind 且无 BLOCKED comment", "first_seen": 1795706141, "status": "new"}
+{"task_id": "t_a8eefbdf", "kind": "missing_output", "detail": "声明产出缺失/空: D:/Hermes环境准备/AI漫剧制作-sync/reviews/REV-302-CONT-20261126-v1.md", "first_seen": 1795707461, "status": "new"}
+{"task_id": "t_c05654e2", "kind": "state_conflict", "detail": "blocked 但无 block_kind 且无 BLOCKED comment", "first_seen": 1795787465, "status": "new"}
+{"task_id": "t_03ac4e57", "kind": "state_conflict", "detail": "子卡 done 但父卡未 done（依赖倒挂）", "first_seen": 1795787465, "status": "new"}
+{"task_id": "t_c05654e2", "kind": "state_conflict", "detail": "blocked 但无 block_kind 且无 BLOCKED comment", "first_seen": 1795874077, "status": "new"}
+{"task_id": "t_03ac4e57", "kind": "state_conflict", "detail": "子卡 done 但父卡未 done（依赖倒挂）", "first_seen": 1795874077, "status": "new"}
+{"task_id": "t_c05654e2", "kind": "state_conflict", "detail": "blocked 但无 block_kind 且无 BLOCKED comment", "first_seen": 1795960529, "status": "new"}
+{"task_id": "t_03ac4e57", "kind": "state_conflict", "detail": "子卡 done 但父卡未 done（依赖倒挂）", "first_seen": 1795960529, "status": "new"}
+{"task_id": "senmuse:acc2", "kind": "senmuse_not_ready", "detail": "acc2 非 ready（state=unknown action=error） TimeoutError: timed out", "first_seen": 1795964043, "status": "new"}
+{"task_id": "senmuse:acc3", "kind": "senmuse_not_ready", "detail": "acc3 非 ready（state=unknown action=error） TimeoutError: timed out", "first_seen": 1795964053, "status": "new"}
+{"task_id": "senmuse:acc4", "kind": "senmuse_not_ready", "detail": "acc4 非 ready（state=unknown action=started）", "first_seen": 1795966955, "status": "new"}
+{"task_id": "t_c05654e2", "kind": "state_conflict", "detail": "blocked 但无 block_kind 且无 BLOCKED comment", "first_seen": 1796097071, "status": "new"}
+{"task_id": "t_03ac4e57", "kind": "state_conflict", "detail": "子卡 done 但父卡未 done（依赖倒挂）", "first_seen": 1796097071, "status": "new"}
+{"task_id": "senmuse:acc2", "kind": "senmuse_not_ready", "detail": "acc2 非 ready（state=unknown action=started）", "first_seen": 1796097108, "status": "new"}
+{"task_id": "senmuse:acc3", "kind": "senmuse_not_ready", "detail": "acc3 非 ready（state=unknown action=started）", "first_seen": 1796097112, "status": "new"}
+{"task_id": "senmuse:acc4", "kind": "senmuse_not_ready", "detail": "acc4 非 ready（state=unknown action=started）", "first_seen": 1796097117, "status": "new"}
+{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-PATROL-ESTIMATE-RETRY-20261201.md", "first_seen": 1796137003, "status": "new"}
+{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-SCRIPT-20261201.md", "first_seen": 1796137243, "status": "new"}
+{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-SCRIPT-20261201.md", "first_seen": 1796137543, "status": "new"}
+{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-SCRIPT-20261201.md", "first_seen": 1796137783, "status": "new"}
+{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-SCRIPT-20261201.md", "first_seen": 1796138083, "status": "new"}
+{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-SCRIPT-20261201.md", "first_seen": 1796138326, "status": "new"}
+{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-SCRIPT-20261201.md", "first_seen": 1796138626, "status": "new"}
+{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "fetch 失败: fatal: unable to access 'https://github.com/2978349802zyk-ops/ai-short-drama-workflow.git/': Failed to connect to github.com port 443 via 127.0.0.1 after 2072 ms: Could not connect to server", "first_seen": 1796178626, "status": "new"}
+{"task_id": "BP-EP03-SHOT-S1-20261202-v1.md", "kind": "estimate_retry_exhausted", "detail": "估算重试3次仍失败：HTTP 非200: HTTP:000", "first_seen": 1796183014, "status": "new"}
+{"task_id": "t_03ac4e57", "kind": "state_conflict", "detail": "子卡 done 但父卡未 done（依赖倒挂）", "first_seen": 1796183501, "status": "new"}
+{"task_id": "senmuse:acc4", "kind": "senmuse_not_ready", "detail": "acc4 非 ready（state=error action=woken） TimeoutError: timed out | wakeStatus=200 vmState=UNKNOWN->UNKNOWN vmIdChanged=False | recheck_state=error", "first_seen": 1796183545, "status": "new"}
+{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "fetch 失败: fatal: unable to access 'https://github.com/2978349802zyk-ops/ai-short-drama-workflow.git/': Failed to connect to github.com port 443 via 127.0.0.1 after 2086 ms: Could not connect to server", "first_seen": 1796183812, "status": "new"}
+{"task_id": "senmuse:acc2", "kind": "senmuse_not_ready", "detail": "acc2 非 ready（state=unknown action=started）", "first_seen": 1796183817, "status": "new"}
+{"task_id": "senmuse:acc3", "kind": "senmuse_not_ready", "detail": "acc3 非 ready（state=unknown action=started）", "first_seen": 1796183821, "status": "new"}
+{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "fetch 失败: fatal: unable to access 'https://github.com/2978349802zyk-ops/ai-short-drama-workflow.git/': TLS connect error: error:0A000126:SSL routines::unexpected eof while reading", "first_seen": 1796186171, "status": "new"}
+{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "fetch 失败: fatal: unable to access 'https://github.com/2978349802zyk-ops/ai-short-drama-workflow.git/': Failed to connect to github.com port 443 via 127.0.0.1 after 2113 ms: Could not connect to server", "first_seen": 1796189272, "status": "new"}
+{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "fetch 失败: fatal: unable to access 'https://github.com/2978349802zyk-ops/ai-short-drama-workflow.git/': Failed to connect to github.com port 443 via 127.0.0.1 after 2016 ms: Could not connect to server", "first_seen": 1796190522, "status": "new"}
+{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-EDIT-20261202.md", "first_seen": 1796207070, "status": "new"}
+{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-EDIT-20261202.md", "first_seen": 1796207310, "status": "new"}
+{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-EDIT-20261202.md", "first_seen": 1796207550, "status": "new"}
+{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-EDIT-20261202.md", "first_seen": 1796207790, "status": "new"}
+{"task_id": "__repo_flow__", "kind": "repo_fetch_failed", "detail": "工作区脏或有冲突，跳过拉取与合并（不 reset/不覆盖）: ?? reports/RPT-EP03-EDIT-20261202.md", "first_seen": 1796208031, "status": "new"}
+

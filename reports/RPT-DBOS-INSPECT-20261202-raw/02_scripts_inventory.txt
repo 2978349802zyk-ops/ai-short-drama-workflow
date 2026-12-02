@@ -1,0 +1,74 @@
+# C02 关键脚本清单与指纹（含 .bak 备份清单）
+采集时间: 2026-12-02T19:14:01
+
+当前版本指纹:
+inspect_tick.py	size=34203	mtime=2026-12-01T21:24:14	md5=b0edc007bb2cee71e7515f9b1b61e648
+blueprint_dispatch.py	size=16429	mtime=2026-12-02T11:23:12	md5=cd8b64bc56c714d801fb8fa786c9e555
+auto_release.py	size=14215	mtime=2026-12-02T11:23:12	md5=f5664dce7b8849cd10703cbcd63b6f2e
+patrol_watchdog.py	size=8024	mtime=2026-12-02T17:31:25	md5=6340d9063d43a45199b4cd49d971b524
+config.env	size=8767	mtime=2026-12-01T22:07:08	md5=17879976d5e84db339165a1ee05e9032
+
+备份文件（含时间戳）:
+README.md
+TEAM.md
+__pycache__
+_watch_card.py
+auto_release.py
+auto_release.py.20261130_194636.bak
+auto_release.py.20261130_213430.bak
+auto_release.py.20261202_112312.bak
+auto_release.py.bak-autoloop-20261127-191735
+auto_release.py.bak-nowhitelist-20261127-181154
+auto_release.py.bak-realrelease-20261127-174422
+backup-20261111-0019
+blueprint_dispatch.py
+blueprint_dispatch.py.20261130_200602.bak
+blueprint_dispatch.py.20261201_225200.bak
+blueprint_dispatch.py.20261202_112312.bak
+blueprint_dispatch.py.bak-autoloop-20261127-191735
+blueprint_dispatch.py.bak-estfix-20261127-185001
+board_server.py
+board_view.py
+card_produce_check.py
+config.env
+config.env.20261201_202142.bak
+config.env.20261201_210127.bak
+config.env.20261201_220540.bak
+config.env.bak-20261022-2114
+config.env.bak-20261116233638-preupall
+config.env.bak-autoloop-20261127-191735
+config.env.bak-fallback-20261127-210729
+config.env.bak-hermesmodel-20261127-201454
+daily_review.py
+dispatch_claude.sh
+dispatch_claude.sh.bak-20261115232539
+inspect_logs
+inspect_tick.py
+inspect_tick.py.20261128_230206.bak
+inspect_tick.py.20261129_204303.bak
+inspect_tick.py.20261130_202341.bak
+inspect_tick.py.20261130_203808.bak
+inspect_tick.py.20261201_212406.bak
+inspect_tick.py.bak-autoloop-20261127-191735
+inspect_tick.py.bak-discover-20261127-172319
+inspect_tick.py.bak-live-hook-20261127-110839
+inspect_tick.py.bak-nowhitelist-20261127-181154
+inspect_tick.py.bak-realrelease-20261127-174422
+inspect_tick.py.bak.20261128_231835
+inspect_tick.py.bak.20261129_225242
+inspect_tick.py.bak.20261129_234547
+kanban_auto_dispatch.py
+kanban_auto_dispatch.py.20261130_122342.bak
+kanban_tick.py
+logs
+patrol_watchdog.py
+patrol_watchdog.py.20261202_170806.bak
+patrol_watchdog.py.20261202_173125.bak
+rollback_claude_qwen.sh
+selftest_produce_fix.py
+split_boards_once.py
+team_open.py
+uninstall.sh
+wf_board_json.py
+wf_common.py
+wf_split.py

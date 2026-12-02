@@ -1,0 +1,671 @@
+# C10 放行台账 .state/blueprint_flow.json（auto_release.py:91 指向）
+采集时间: 2026-12-02T19:16:44
+
+路径: D:/Hermes环境准备/AI漫剧制作-sync\.state\blueprint_flow.json
+mtime: 2026-12-02T19:00:49, size 24816
+顶层: version=1, processed=40 条, releases=22 条
+processed 状态分布: {'recorded_no_meta_no_exec': 14, 'recorded_auto_run_false': 1, 'card_created_blocked': 25}
+releases 状态分布: {'?': 22}
+
+全量 JSON:
+{
+ "version": 1,
+ "processed": {
+  "BP-302-CONT-20261126-v1.md|7be9681a3bf8": {
+   "file": "BP-302-CONT-20261126-v1.md",
+   "sha": "7be9681a3bf8",
+   "meta": {},
+   "status": "recorded_no_meta_no_exec"
+  },
+  "BP-302-CONT-20261126-v2.md|d4e15f1ec682": {
+   "file": "BP-302-CONT-20261126-v2.md",
+   "sha": "d4e15f1ec682",
+   "meta": {},
+   "status": "recorded_no_meta_no_exec"
+  },
+  "BP-302-CONT-20261126-v3.md|4384879f9643": {
+   "file": "BP-302-CONT-20261126-v3.md",
+   "sha": "4384879f9643",
+   "meta": {},
+   "status": "recorded_no_meta_no_exec"
+  },
+  "BP-302-CONT-20261126-v4.md|db64467d60ab": {
+   "file": "BP-302-CONT-20261126-v4.md",
+   "sha": "db64467d60ab",
+   "meta": {},
+   "status": "recorded_no_meta_no_exec"
+  },
+  "BP-302-CONT-20261126-v5.md|89a949e9dcbe": {
+   "file": "BP-302-CONT-20261126-v5.md",
+   "sha": "89a949e9dcbe",
+   "meta": {},
+   "status": "recorded_no_meta_no_exec"
+  },
+  "BP-302-CONT-20261126-v6.md|565785847a93": {
+   "file": "BP-302-CONT-20261126-v6.md",
+   "sha": "565785847a93",
+   "meta": {},
+   "status": "recorded_no_meta_no_exec"
+  },
+  "BP-AUTO-20261126-v1.md|e3a6d6094837": {
+   "file": "BP-AUTO-20261126-v1.md",
+   "sha": "e3a6d6094837",
+   "meta": {
+    "auto_run": "true/false`（false = 只发现不自动跑，等用户）",
+    "budget_tokens": "数字`（本蓝图总上限）",
+    "executor": "角色`（如 cc-python / cc-pm；禁止把 cc-review 当执行者）",
+    "output": "仓库相对路径`（如 reports/RPT-XXX.md，唯一产出）",
+    "risk": "normal/high`（high = 大方案/公开推送/大额度/改分工流程，永远不自动放行）"
+   },
+   "status": "recorded_auto_run_false"
+  },
+  "BP-AUTO-20261126-v2.md|6a92deb14b36": {
+   "file": "BP-AUTO-20261126-v2.md",
+   "sha": "6a92deb14b36",
+   "meta": {},
+   "status": "recorded_no_meta_no_exec"
+  },
+  "BP-AUTOPULL-20261126-v1.md|6ea1609a73c8": {
+   "file": "BP-AUTOPULL-20261126-v1.md",
+   "sha": "6ea1609a73c8",
+   "meta": {},
+   "status": "recorded_no_meta_no_exec"
+  },
+  "BP-AUTOPULL-20261126-v2.md|4079bd2f053a": {
+   "file": "BP-AUTOPULL-20261126-v2.md",
+   "sha": "4079bd2f053a",
+   "meta": {},
+   "status": "recorded_no_meta_no_exec"
+  },
+  "BP-EP02-RERUN-20261127-v1.md|fd3529a214c8": {
+   "file": "BP-EP02-RERUN-20261127-v1.md",
+   "sha": "fd3529a214c8",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "80000",
+    "executor": "cc-python",
+    "output": "reports/RPT-EP02-RERUN-20261127.md",
+    "risk": "normal"
+   },
+   "estimate": 28000,
+   "estimate_excerpt": "输入词元 ≈ 6000｜输出词元 ≈ 22000｜总词元 ≈ 28000｜未超限",
+   "status": "card_created_blocked",
+   "card_id": "bfd40f63"
+  },
+  "BP-ROLES-20261126-v1.md|1e62affb468e": {
+   "file": "BP-ROLES-20261126-v1.md",
+   "sha": "1e62affb468e",
+   "meta": {},
+   "status": "recorded_no_meta_no_exec"
+  },
+  "BP-SYNC-20261126-v1.md|a867405184c3": {
+   "file": "BP-SYNC-20261126-v1.md",
+   "sha": "a867405184c3",
+   "meta": {},
+   "status": "recorded_no_meta_no_exec"
+  },
+  "BP-TEST-20261126-v1.md|ec8145d1f57e": {
+   "file": "BP-TEST-20261126-v1.md",
+   "sha": "ec8145d1f57e",
+   "meta": {},
+   "status": "recorded_no_meta_no_exec"
+  },
+  "BP-EP02-DINGZHUANG-20261127-v1.md|0e4daf825c4b": {
+   "file": "BP-EP02-DINGZHUANG-20261127-v1.md",
+   "sha": "0e4daf825c4b",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "60000",
+    "executor": "cc-python",
+    "output": "reports/RPT-EP02-DINGZHUANG-20261127.md",
+    "risk": "normal"
+   },
+   "estimate": 4000,
+   "estimate_excerpt": "输入词元：2500\n输出词元：1500\n总词元：4000",
+   "status": "card_created_blocked",
+   "card_id": "e9dc722e"
+  },
+  "BP-EP02-DINGZHUANG-20261127-v2.md|ec3a1cdeaf04": {
+   "file": "BP-EP02-DINGZHUANG-20261127-v2.md",
+   "sha": "ec3a1cdeaf04",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "60000",
+    "executor": "cc-python",
+    "output": "reports/RPT-EP02-DINGZHUANG-20261127-v2.md",
+    "risk": "normal"
+   },
+   "estimate": 26500,
+   "estimate_excerpt": "输入词元：4500\n输出词元：22000\n总词元：26500",
+   "status": "card_created_blocked",
+   "card_id": "36bab528"
+  },
+  "BP-EP02-DINGZHUANG-20261127-v3.md|66551e68aa04": {
+   "file": "BP-EP02-DINGZHUANG-20261127-v3.md",
+   "sha": "66551e68aa04",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "60000",
+    "executor": "cc-python",
+    "output": "reports/RPT-EP02-DINGZHUANG-20261127-v3.md",
+    "risk": "normal"
+   },
+   "estimate": 28000,
+   "estimate_excerpt": "输入词元：18000\n输出词元：10000\n总词元：28000",
+   "status": "card_created_blocked",
+   "card_id": "99582aa7"
+  },
+  "BP-EP02-DINGZHUANG-20261127-v4.md|d955f2a312fc": {
+   "file": "BP-EP02-DINGZHUANG-20261127-v4.md",
+   "sha": "d955f2a312fc",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "60000",
+    "executor": "cc-python",
+    "output": "reports/RPT-EP02-DINGZHUANG-20261127-v4.md",
+    "risk": "normal"
+   },
+   "estimate": 36000,
+   "estimate_excerpt": "输入词元：22000\n输出词元：14000\n总词元：36000",
+   "status": "card_created_blocked",
+   "card_id": "2cf7ca43"
+  },
+  "BP-EP02-DINGZHUANG-20261127-v5.md|cbd020b80c3c": {
+   "file": "BP-EP02-DINGZHUANG-20261127-v5.md",
+   "sha": "cbd020b80c3c",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "60000",
+    "executor": "cc-python",
+    "output": "reports/RPT-EP02-DINGZHUANG-20261127-v5.md",
+    "risk": "normal"
+   },
+   "estimate": 22000,
+   "estimate_excerpt": "输入词元：8000\n输出词元：14000\n总词元：22000",
+   "status": "card_created_blocked",
+   "card_id": "1a05d4d0"
+  },
+  "BP-EP02-SHOT-S1-20261128-v1.md|0fffd7cd4554": {
+   "file": "BP-EP02-SHOT-S1-20261128-v1.md",
+   "sha": "0fffd7cd4554",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "60000",
+    "executor": "cc-python",
+    "output": "reports/RPT-EP02-SHOT-S1-20261128.md",
+    "risk": "normal"
+   },
+   "estimate": 25000,
+   "estimate_excerpt": "输入词元：15000\n输出词元：10000\n总词元：25000",
+   "status": "card_created_blocked",
+   "card_id": "055385b9"
+  },
+  "BP-EP02-SHOT-S1-20261128-v2.md|9356a4e1b14d": {
+   "file": "BP-EP02-SHOT-S1-20261128-v2.md",
+   "sha": "9356a4e1b14d",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "60000",
+    "executor": "cc-python",
+    "output": "reports/RPT-EP02-SHOT-S1-20261128-v2.md",
+    "risk": "normal"
+   },
+   "estimate": 20000,
+   "estimate_excerpt": "输入词元：12000\n输出词元：8000\n总词元：20000",
+   "status": "card_created_blocked",
+   "card_id": "22202fcb"
+  },
+  "BP-EP02-SHOT-S2S4-20261128-v1.md|eec986cf2296": {
+   "file": "BP-EP02-SHOT-S2S4-20261128-v1.md",
+   "sha": "eec986cf2296",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "80000",
+    "executor": "cc-python",
+    "output": "reports/RPT-EP02-SHOT-S2S4-20261128.md",
+    "risk": "normal"
+   },
+   "estimate": 40000,
+   "estimate_excerpt": "输入词元：25000\n输出词元：15000\n总词元：40000",
+   "status": "card_created_blocked",
+   "card_id": "e4688904"
+  },
+  "BP-EP02-SHOT-S5S7-20261128-v1.md|445840e28003": {
+   "file": "BP-EP02-SHOT-S5S7-20261128-v1.md",
+   "sha": "445840e28003",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "80000",
+    "executor": "cc-python",
+    "output": "reports/RPT-EP02-SHOT-S5S7-20261128.md",
+    "risk": "normal"
+   },
+   "estimate": 30000,
+   "estimate_excerpt": "输入词元：12000\n输出词元：18000\n总词元：30000",
+   "status": "card_created_blocked",
+   "card_id": "569d660f"
+  },
+  "BP-EP02-SHOT-S2S7-20261129-v2.md|017e6fd0aa76": {
+   "file": "BP-EP02-SHOT-S2S7-20261129-v2.md",
+   "sha": "017e6fd0aa76",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "160000",
+    "executor": "cc-python",
+    "output": "reports/RPT-EP02-SHOT-S2S7-20261129.md",
+    "risk": "normal"
+   },
+   "estimate": 34000,
+   "estimate_excerpt": "输入词元：22000\n输出词元：12000\n总词元：34000",
+   "status": "card_created_blocked",
+   "card_id": "bc3cc60d"
+  },
+  "BP-EP02-SHOT-S2S7-20261129-v3.md|a2baa8135399": {
+   "file": "BP-EP02-SHOT-S2S7-20261129-v3.md",
+   "sha": "a2baa8135399",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "400000",
+    "executor": "cc-python",
+    "output": "reports/RPT-EP02-SHOT-S2S7-20261129.md",
+    "risk": "normal"
+   },
+   "estimate": 340000,
+   "estimate_excerpt": "输入词元：120000\n输出词元：220000\n总词元：340000",
+   "status": "card_created_blocked",
+   "card_id": "d0baefa1"
+  },
+  "BP-EP02-CUT-REVIEW-20261130-v1.md|d224729bab29": {
+   "file": "BP-EP02-CUT-REVIEW-20261130-v1.md",
+   "sha": "d224729bab29",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "60000",
+    "executor": "cc-python",
+    "risk": "normal"
+   },
+   "status": "recorded_no_meta_no_exec"
+  },
+  "BP-EP02-CUT-REVIEW-20261130-v1.md|4cc915152a91": {
+   "file": "BP-EP02-CUT-REVIEW-20261130-v1.md",
+   "sha": "4cc915152a91",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "60000",
+    "executor": "cc-python",
+    "risk": "normal",
+    "output": "reports/RPT-EP02-CUT-REVIEW-20261130.md"
+   },
+   "estimate": 9000,
+   "estimate_excerpt": "输入词元：6000\n输出词元：3000\n总词元：9000",
+   "status": "card_created_blocked",
+   "card_id": "35cf3677"
+  },
+  "BP-EP02-SCRIPT-FIX-20261130-v1.md|5db91feac12d": {
+   "file": "BP-EP02-SCRIPT-FIX-20261130-v1.md",
+   "sha": "5db91feac12d",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "40000",
+    "executor": "cc-python",
+    "output": "reports/RPT-EP02-SCRIPT-FIX-20261130.md",
+    "risk": "normal"
+   },
+   "estimate": 11000,
+   "estimate_excerpt": "输入词元：5000\n输出词元：6000\n总词元：11000",
+   "status": "card_created_blocked",
+   "card_id": "5cda6a29"
+  },
+  "BP-EP02-EDIT-20261130-v1.md|107daca4933a": {
+   "file": "BP-EP02-EDIT-20261130-v1.md",
+   "sha": "107daca4933a",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "80000",
+    "executor": "cc-python",
+    "output": "reports/RPT-EP02-EDIT-20261130.md",
+    "risk": "normal"
+   },
+   "estimate": 11000,
+   "estimate_excerpt": "输入词元：8000\n输出词元：3000\n总词元：11000",
+   "status": "card_created_blocked",
+   "card_id": "d5f38d20"
+  },
+  "BP-EP03-PLAN-20261201-v1.md|fa8814169d64": {
+   "file": "BP-EP03-PLAN-20261201-v1.md",
+   "sha": "fa8814169d64",
+   "meta": {
+    "auto_run": "false",
+    "risk": "high"
+   },
+   "status": "recorded_no_meta_no_exec"
+  },
+  "BP-EP03-PLAN-DECISION-20261201-v1.md|654aae7d35e6": {
+   "file": "BP-EP03-PLAN-DECISION-20261201-v1.md",
+   "sha": "654aae7d35e6",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "60000",
+    "executor": "ai-junshi",
+    "risk": "normal",
+    "output": "reports/RPT-EP03-PLAN-DECISION-20261201.md"
+   },
+   "estimate": 3000,
+   "estimate_excerpt": "输入词元：1000\n输出词元：2000\n总词元：3000",
+   "status": "card_created_blocked",
+   "card_id": "f9d9cbda"
+  },
+  "BP-DIRECT-CONNECT-20261201-v1.md|00718e75b9d6": {
+   "file": "BP-DIRECT-CONNECT-20261201-v1.md",
+   "sha": "00718e75b9d6",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "40000",
+    "executor": "cc-python",
+    "risk": "normal",
+    "output": "reports/RPT-DIRECT-CONNECT-20261201.md"
+   },
+   "estimate": 12000,
+   "estimate_excerpt": "输入词元：3500\n输出词元：8500\n总词元：12000",
+   "status": "card_created_blocked",
+   "card_id": "8ae426a9"
+  },
+  "BP-EP03-SCRIPT-20261201-v1.md|f1d1c72b2bd9": {
+   "file": "BP-EP03-SCRIPT-20261201-v1.md",
+   "sha": "f1d1c72b2bd9",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "60000",
+    "executor": "ai-junshi",
+    "risk": "normal",
+    "output": "reports/RPT-EP03-SCRIPT-20261201.md"
+   },
+   "estimate": 30000,
+   "estimate_excerpt": "输入词元：18000\n输出词元：12000\n总词元：30000",
+   "status": "card_created_blocked",
+   "card_id": "ad303d61"
+  },
+  "BP-PATROL-ESTIMATE-RETRY-20261201-v1.md|f279d83c0b35": {
+   "file": "BP-PATROL-ESTIMATE-RETRY-20261201-v1.md",
+   "sha": "f279d83c0b35",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "40000",
+    "executor": "cc-python",
+    "risk": "normal",
+    "output": "reports/RPT-PATROL-ESTIMATE-RETRY-20261201.md"
+   },
+   "estimate": 5800,
+   "estimate_excerpt": "输入词元：4200\n输出词元：1600\n总词元：5800",
+   "status": "card_created_blocked",
+   "card_id": "10139bb4"
+  },
+  "BP-DIRECT-CONNECT-RESUME-20261201-v1.md|7deb709d7017": {
+   "file": "BP-DIRECT-CONNECT-RESUME-20261201-v1.md",
+   "sha": "7deb709d7017",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "40000",
+    "executor": "cc-python",
+    "risk": "normal",
+    "output": "reports/RPT-DIRECT-CONNECT-20261201.md"
+   },
+   "estimate": 34000,
+   "estimate_excerpt": "输入词元：12000\n输出词元：22000\n总词元：34000",
+   "status": "card_created_blocked",
+   "card_id": "bb738c3b"
+  },
+  "BP-EP03-SHOT-S1-20261202-v1.md|9b5739e58fac": {
+   "file": "BP-EP03-SHOT-S1-20261202-v1.md",
+   "sha": "9b5739e58fac",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "60000",
+    "executor": "cc-python",
+    "output": "reports/RPT-EP03-SHOT-S1-20261202-v1.md",
+    "risk": "normal"
+   },
+   "estimate": 38000,
+   "estimate_excerpt": "输入词元：32000\n输出词元：6000\n总词元：38000",
+   "status": "card_created_blocked",
+   "error": "HTTP 非200: HTTP:000",
+   "retry_count": 1,
+   "card_id": "93448b27"
+  },
+  "BP-EP03-SHOTS-S2S7-20261202-v1.md|5eec624e2239": {
+   "file": "BP-EP03-SHOTS-S2S7-20261202-v1.md",
+   "sha": "5eec624e2239",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "240000",
+    "executor": "cc-python",
+    "output": "reports/RPT-EP03-SHOTS-S2S7-20261202.md",
+    "risk": "normal"
+   },
+   "estimate": 161000,
+   "estimate_excerpt": "输入词元：145000\n输出词元：16000\n总词元：161000",
+   "status": "card_created_blocked",
+   "error": "HTTP 非200: HTTP:000",
+   "retry_count": 1,
+   "card_id": "69e491fa"
+  },
+  "BP-EP03-EDIT-20261202-v1.md|58bfe2d4a4a7": {
+   "file": "BP-EP03-EDIT-20261202-v1.md",
+   "sha": "58bfe2d4a4a7",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "120000",
+    "executor": "cc-python",
+    "risk": "normal",
+    "output": "reports/RPT-EP03-EDIT-20261202.md"
+   },
+   "estimate": 55000,
+   "estimate_excerpt": "输入词元：45000\n输出词元：10000\n总词元：55000",
+   "status": "card_created_blocked",
+   "card_id": "064ef598"
+  },
+  "BP-DBOS-INSPECT-20261202-v1.md|0c7678b7a8ce": {
+   "file": "BP-DBOS-INSPECT-20261202-v1.md",
+   "sha": "0c7678b7a8ce",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "200000",
+    "executor": "cc-python",
+    "risk": "normal",
+    "output": "reports/RPT-DBOS-INSPECT-20261202.md"
+   },
+   "estimate": 97000,
+   "estimate_excerpt": "输入词元：65000\n输出词元：32000\n总词元：97000",
+   "status": "card_created_blocked",
+   "card_id": "bfa1eb6e"
+  },
+  "BP-EP03-SHOT-S5-REDO-20261202-v1.md|6cae963c4a8b": {
+   "file": "BP-EP03-SHOT-S5-REDO-20261202-v1.md",
+   "sha": "6cae963c4a8b",
+   "meta": {
+    "auto_run": "true",
+    "budget_tokens": "80000",
+    "executor": "cc-python",
+    "risk": "normal",
+    "output": "reports/RPT-EP03-SHOT-S5-REDO-20261202.md"
+   },
+   "estimate": 62000,
+   "estimate_excerpt": "输入词元：28000\n输出词元：34000\n总词元：62000",
+   "status": "card_created_blocked",
+   "card_id": "b3a2f43c"
+  }
+ },
+ "releases": {
+  "t_bfd40f63": {
+   "released": true,
+   "released_at": "2026-12-01T20:21:42",
+   "note": "归档止重试：BP-EP02-RERUN-20261127-v1 蓝图自动建卡，门禁已通过（估算28000/上限80000）、后续已重做，旧卡留存归档防重派。"
+  },
+  "t_e9dc722e": {
+   "released": true,
+   "released_at": "2026-12-01T20:21:42",
+   "note": "归档止重试：BP-EP02-DINGZHUANG-20261127-v1 蓝图自动建卡，已由 v5 取代，门禁通过（估算4000/上限60000），旧卡留存归档防重派。"
+  },
+  "t_36bab528": {
+   "released": true,
+   "released_at": "2026-11-27T19:29:31",
+   "estimate": 26500,
+   "executor": "cc-python",
+   "card_run": 1,
+   "note": "补记幂等：19:29:31 巡检轮 auto_release 全门禁通过(估算26500/上限60000)已unblock+claimed(19:29:35)，派发命令120s超时进程被杀在写releases前，故补记。不动卡/worker/其他条目。"
+  },
+  "t_99582aa7": {
+   "released": true,
+   "released_at": "2026-11-27T20:00:14",
+   "estimate": 28000,
+   "executor": "cc-python",
+   "dispatch_exit": 1,
+   "dispatch_tail": "d：写出声明产…\"\n\n会话：          20261127_195949_0f1922\n标题：          按卡正文任务书执行BP-EP02-DINGZHUANG-20261127-v3.md：写出声明产…\n时长：          21秒\n消息：          2（用户 1 条，工具调用 0 次）\n[20:00:11] 失败(exit=1) → block t_99582aa7\n",
+   "note": "归档止重试：v3蓝图已被v4/v5取代，EP02定妆图改走云端生成，不再重跑；卡t_99582aa7已归档(2026-11-28)，released幂等+归档双保险，巡检不再放行。"
+  },
+  "t_1a05d4d0": {
+   "released": true,
+   "released_at": "2026-11-28T21:16:20",
+   "estimate": 22000,
+   "executor": "cloud-20261128",
+   "card_run": "",
+   "note": "止重试：v5 定妆图已改走云端生成（12 张已齐），RPT v5 已回（PC 侧 0 张），不再重跑；补标记防卡状态改回 blocked 时被巡检放行"
+  },
+  "t_bc3cc60d": {
+   "released": true,
+   "released_at": "2026-11-29 23:33:59",
+   "estimate": 34000,
+   "executor": "cc-python",
+   "card_run": "",
+   "note": "归档止重试：v2估算34000但二次估算340000超160000预算未放行，worker run#28 exit=124失败；已被 v3（预算400000）取代，防重复放行/执行。"
+  },
+  "t_d0baefa1": {
+   "released": true,
+   "released_at": "2026-11-30T12:23:29",
+   "estimate": 340000,
+   "executor": "cc-python",
+   "card_run": "",
+   "note": "归档止重试：S2–S7 产出与台账已由旧卡完成（文件/台账 mtime 11-29 23:24–23:27，早于本卡 23:36 建卡）；本卡两轮 run 均未执行生成（run#29 stale_lock 回收、run#30 project_dir 多 /python 派单失败），归档防重派。"
+  },
+  "t_35cf3677": {
+   "released": true,
+   "released_at": "2026-11-30T13:04:36",
+   "estimate": 9000,
+   "executor": "cc-python",
+   "dispatch_exit": 127,
+   "dispatch_tail": "bash: dispatch_claude.sh: No such file or directory\n"
+  },
+  "t_5cda6a29": {
+   "released": true,
+   "released_at": "2026-11-30T19:42:05",
+   "estimate": 11000,
+   "executor": "cc-python",
+   "dispatch_exit": 127,
+   "dispatch_tail": "bash: dispatch_claude.sh: No such file or directory\n",
+   "note": "归档止重试：报告 RPT-EP02-SCRIPT-FIX-20261130.md 已产出并提交核验（commit 82264fa + 4ac8965，报告文件 4728 字节）；板面 running/run#34 为 worker 已收尾但状态未回写（无 worker_pid/心跳、进程链已退出）；归档防重派。"
+  },
+  "t_d5f38d20": {
+   "released": true,
+   "released_at": "2026-11-30T20:25:08",
+   "estimate": 11000,
+   "executor": "cc-python",
+   "note": "归档止重试：产出已全部完成并核验（报告 reports/RPT-EP02-EDIT-20261130.md 5277字节、成片 EP02_精剪_v1.mp4 11131241字节，ffprobe 33.79s/-16.8LUFS）；commit 25ec80b 带卡号 t_d5f38d20 已提交。卡面假 running/blocked 为 auto_release 派单同步 timeout=120 杀 worker 链、收尾状态未回写所致（非真秒退）；归档防重派。"
+  },
+  "t_984b30b3": {
+   "released": true,
+   "released_at": "2026-12-01T20:21:42",
+   "note": "归档止重试：Gmail固定出口看门狗脚本已交付完成（卡状态 done，协调者实跑 22/22 SELF_TEST_OK），留存归档防重派。"
+  },
+  "t_72a9a314": {
+   "released": true,
+   "released_at": "2026-12-01T20:21:42",
+   "note": "归档止重试：BP-AUTO 第二步建卡+估算机制验证卡，验证已完成（明确不派单/不调模型），留存归档防重派。"
+  },
+  "t_c05654e2": {
+   "released": true,
+   "released_at": "2026-12-01T20:21:42",
+   "note": "归档止重试：第七步包装器测试卡（验证 workdir 与产出路径解析，不真派单/不调模型），验证已完成，留存归档防重派。"
+  },
+  "t_f9d9cbda": {
+   "released": true,
+   "released_at": "2026-12-01T22:11:28",
+   "estimate": 3000,
+   "executor": "ai-junshi",
+   "dispatch_mode": "detached",
+   "dispatch_pid": 26208,
+   "dispatch_log": "C:/Users/admin/AppData/Local/hermes/scripts/hermes-wf\\logs\\workers\\t_f9d9cbda.out"
+  },
+  "t_8ae426a9": {
+   "released": true,
+   "released_at": "2026-12-01T22:46:21",
+   "estimate": 12000,
+   "executor": "cc-python",
+   "dispatch_mode": "detached",
+   "dispatch_pid": 13872,
+   "dispatch_log": "C:/Users/admin/AppData/Local/hermes/scripts/hermes-wf\\logs\\workers\\t_8ae426a9.out"
+  },
+  "t_ad303d61": {
+   "released": true,
+   "released_at": "2026-12-01T22:46:25",
+   "estimate": 30000,
+   "executor": "ai-junshi",
+   "dispatch_mode": "detached",
+   "dispatch_pid": 2856,
+   "dispatch_log": "C:/Users/admin/AppData/Local/hermes/scripts/hermes-wf\\logs\\workers\\t_ad303d61.out"
+  },
+  "t_10139bb4": {
+   "released": true,
+   "released_at": "2026-12-01T22:46:30",
+   "estimate": 5800,
+   "executor": "cc-python",
+   "dispatch_mode": "detached",
+   "dispatch_pid": 36200,
+   "dispatch_log": "C:/Users/admin/AppData/Local/hermes/scripts/hermes-wf\\logs\\workers\\t_10139bb4.out"
+  },
+  "t_bb738c3b": {
+   "released": true,
+   "released_at": "2026-12-02T10:31:37",
+   "estimate": 34000,
+   "executor": "cc-python",
+   "dispatch_mode": "detached",
+   "dispatch_pid": 4800,
+   "dispatch_log": "C:/Users/admin/AppData/Local/hermes/scripts/hermes-wf\\logs\\workers\\t_bb738c3b.out"
+  },
+  "t_93448b27": {
+   "released": true,
+   "released_at": "2026-12-02T13:28:34",
+   "estimate": 38000,
+   "executor": "cc-python",
+   "dispatch_mode": "detached",
+   "dispatch_pid": 22780,
+   "dispatch_log": "C:/Users/admin/AppData/Local/hermes/scripts/hermes-wf\\logs\\workers\\t_93448b27.out"
+  },
+  "t_69e491fa": {
+   "released": true,
+   "released_at": "2026-12-02T17:06:12",
+   "estimate": 161000,
+   "executor": "cc-python",
+   "dispatch_mode": "detached",
+   "dispatch_pid": 18560,
+   "dispatch_log": "C:/Users/admin/AppData/Local/hermes/scripts/hermes-wf\\logs\\workers\\t_69e491fa.out"
+  },
+  "t_bfa1eb6e": {
+   "released": true,
+   "released_at": "2026-12-02T18:44:52",
+   "estimate": 97000,
+   "executor": "cc-python",
+   "dispatch_mode": "detached",
+   "dispatch_pid": 6228,
+   "dispatch_log": "C:/Users/admin/AppData/Local/hermes/scripts/hermes-wf\\logs\\workers\\t_bfa1eb6e.out"
+  },
+  "t_b3a2f43c": {
+   "released": true,
+   "released_at": "2026-12-02T19:00:49",
+   "estimate": 62000,
+   "executor": "cc-python",
+   "dispatch_mode": "detached",
+   "dispatch_pid": 27888,
+   "dispatch_log": "C:/Users/admin/AppData/Local/hermes/scripts/hermes-wf\\logs\\workers\\t_b3a2f43c.out"
+  }
+ }
+}

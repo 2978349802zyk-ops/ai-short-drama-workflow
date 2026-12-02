@@ -1,0 +1,84 @@
+# C03 cron 任务 7d225dc62bec 配置与最近输出
+采集时间: 2026-12-02T19:14:01
+
+jobs.json 匹配条目:
+[
+  {
+    "id": "7d225dc62bec",
+    "name": "wf:hermes-wf 巡检(inspect_tick)",
+    "prompt": "",
+    "skills": [],
+    "skill": null,
+    "model": null,
+    "provider": null,
+    "base_url": null,
+    "script": "hermes-wf/inspect_tick.py",
+    "no_agent": true,
+    "monitor_script": null,
+    "monitor_url": null,
+    "monitor_state": null,
+    "context_from": null,
+    "schedule": {
+      "kind": "interval",
+      "minutes": 3,
+      "display": "every 3m"
+    },
+    "schedule_display": "every 3m",
+    "repeat": {
+      "times": null,
+      "completed": 168
+    },
+    "enabled": true,
+    "state": "scheduled",
+    "paused_at": null,
+    "paused_reason": null,
+    "created_at": "2026-11-26T21:48:12.169155+08:00",
+    "next_run_at": "2026-12-02T19:15:28.858767+08:00",
+    "last_run_at": "2026-12-02T18:56:40.635410+08:00",
+    "last_status": "ok",
+    "last_error": null,
+    "last_delivery_error": null,
+    "last_delivery_unverified": null,
+    "last_failure": {
+      "at": "2026-12-01T21:44:06.395413+08:00",
+      "detail": "Gateway shutdown (post-interrupt) killed the job's tool subprocess before the run finished."
+    },
+    "failure_streak": 0,
+    "deliver": "local",
+    "origin": null,
+    "enabled_toolsets": null,
+    "workdir": null,
+    "last_dispatch": {
+      "scheduled_at": "2026-12-02T19:11:28.891545+08:00",
+      "dispatched_at": "2026-12-02T19:12:28.809720+08:00",
+      "lateness_seconds": 59.9,
+      "kind": "on_time"
+    },
+    "fire_claim": {
+      "at": "2026-12-02T19:13:29.912658+08:00",
+      "by": "DESKTOP-UMADHAV:2792:2be089925c9d466fb47dce9f4780ad7b"
+    },
+    "pending_slot": {
+      "scheduled_at": "2026-12-02T19:11:28.891545+08:00",
+      "at": "2026-12-02T19:12:28.809720+08:00",
+      "by": "DESKTOP-UMADHAV:2792"
+    }
+  }
+]
+
+最近 15 次输出文件:
+2026-12-02_17-31-00.md
+2026-12-02_17-34-33.md
+2026-12-02_17-56-48.md
+2026-12-02_18-01-13.md
+2026-12-02_18-04-44.md
+2026-12-02_18-09-00.md
+2026-12-02_18-12-40.md
+2026-12-02_18-17-00.md
+2026-12-02_18-20-34.md
+2026-12-02_18-24-59.md
+2026-12-02_18-28-48.md
+2026-12-02_18-32-48.md
+2026-12-02_18-36-59.md
+2026-12-02_18-40-50.md
+2026-12-02_18-56-40.md

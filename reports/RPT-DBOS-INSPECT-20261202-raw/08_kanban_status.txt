@@ -1,0 +1,13 @@
+# C08 hermes-wf 看板状态（只读快照）
+采集时间: 2026-12-02T19:15:18
+
+DB 路径: C:/Users/admin/AppData/Local/hermes/kanban/boards/hermes-wf/kanban.db（由 inspect_tick.py:66 拼接 LOCALAPPDATA\hermes\kanban\boards\<board>\kanban.db）
+表: tasks 共 89 条
+
+状态分布:
+  done: 50
+  archived: 38
+  blocked: 1
+
+running/blocked/ready 卡（最近40）:
+  t_c9cfa146 [blocked] cc-python 2026-11-20 19:30:48 | wb-proxy 接入视频生成 /v1/videos + 国内版账号路由

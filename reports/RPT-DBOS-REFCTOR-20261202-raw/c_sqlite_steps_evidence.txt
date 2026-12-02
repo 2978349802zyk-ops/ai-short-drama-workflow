@@ -1,0 +1,9 @@
+=== 补充证据: release:t_dbostest0001 的 step 执行记录（测试b） ===
+=== DATE: 2026-12-02 20:39:45 ===
+step 记录数: 3
+  function_id=1 step=_step_unblock started=1796215126895 completed=1796215126900
+  function_id=2 step=_step_dispatch started=1796215126917 completed=1796215126919
+  function_id=3 step=_step_write_state started=1796215132790 completed=1796215132794
+  step#1 _step_unblock output=gAWVFwAAAAAAAAB9lCiMAm9rlIiMBmRldGFpbJSMAJR1Lg==
+  step#2 _step_dispatch output=gAWVZQAAAAAAAAB9lCiMAm9rlIiMCGRpc3BhdGNolH2UKIwDcGlklEr/////jANsb2eUjB1URVNUX0hBUk5FU1NfTk9fUkVBTF9ESVNQQVRDSJSMBG1vZGWUjARzdHVilHWMBmRldGFpbJSMAJR1Lg==
+  step#3 _step_write_state output=gAWVFwAAAAAAAAB9lCiMAm9rlIiMBmRldGFpbJSMAJR1Lg==

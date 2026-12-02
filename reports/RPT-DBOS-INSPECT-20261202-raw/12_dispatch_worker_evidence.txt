@@ -1,0 +1,166 @@
+# C12 派单/worker/故障类证据
+采集时间: 2026-12-02T19:17:28
+
+== dispatch.log 全文 ==
+[2026-10-20 12:24:06] 派单 t_dd9f55ef @ cc-dev (pid=12692) priority=5
+[2026-10-20 13:10:09] 派单 t_2596879f @ cc-pm (pid=15620) priority=30
+[2026-10-20 13:20:21] 派单 t_2596879f @ cc-pm (pid=32904) priority=30
+[2026-10-20 13:32:18] 派单 t_50c2807c @ cc-python (pid=21012) priority=20
+[2026-10-20 13:38:18] 派单 t_54064bac @ cc-review (pid=28684) priority=10
+[2026-10-20 16:26:04] 派单 t_06cf5793 @ cc-pm (pid=21272) priority=50
+[2026-10-20 16:30:06] 派单 t_03ac4e57 @ cc-dev (pid=6396) priority=40
+[2026-10-20 16:30:06] 派单 t_6c90231a @ cc-pm (pid=16104) priority=35
+[2026-10-20 16:47:59] 派单 t_0e5be432 @ cc-pm (pid=22048) priority=45
+[2026-10-20 17:02:17] 派单 t_03ac4e57 @ cc-dev (pid=26328) priority=40
+[2026-10-20 17:14:04] 派单 t_80a6a392 @ cc-pm (pid=8492) priority=60
+[2026-10-20 17:14:04] 派单 t_6954fa1c @ cc-dev (pid=192) priority=55
+[2026-10-20 17:34:00] 派单 t_d03fe5dc @ cc-pm (pid=17060) priority=50
+[2026-10-20 17:54:01] 派单 t_e0ae6d67 @ cc-pm (pid=30232) priority=52
+[2026-10-20 18:01:58] 派单 t_665009ea @ cc-review (pid=21664) priority=30
+[2026-10-20 18:55:56] 派单 t_2b1efa1a @ cc-review (pid=24356) priority=40
+[2026-10-21 18:23:10] 派单 t_c0e958b5 @ cc-pm (pid=6732) priority=50
+[2026-10-22 16:34:26] 派单 t_2158f844 @ cc-dev (pid=28656) priority=99
+[2026-10-22 16:34:26] 派单 t_9188277c @ cc-hermes (pid=27580) priority=99
+[2026-10-22 16:38:26] 派单 t_e56d6f20 @ cc-hermes (pid=26872) priority=99
+[2026-10-22 16:44:26] 派单 t_e56d6f20 @ cc-hermes (pid=18496) priority=99
+[2026-10-22 21:14:32] 派单 t_69b85fa6 @ cc-python (pid=13868) priority=20
+[2026-10-22 21:16:32] 派单 t_08da29e0 @ cc-python (pid=27724) priority=18
+[2026-10-22 21:16:32] 派单 t_112c5232 @ cc-hermes (pid=33976) priority=15
+[2026-10-22 21:20:34] 派单 t_69b85fa6 @ cc-python (pid=16796) priority=20
+[2026-10-22 21:30:35] 派单 t_08da29e0 @ cc-python (pid=34428) priority=18
+[2026-10-22 21:30:35] 派单 t_112c5232 @ cc-hermes (pid=25192) priority=15
+[2026-10-22 21:34:30] 派单 t_684b2f27 @ cc-python (pid=33548) priority=10
+[2026-10-23 14:22:50] [dry-run] 会派 t_c1df24f3 @ cc-python workdir=D:/hermes自动化/自动化/python
+[2026-10-23 14:22:51] 派单 t_c1df24f3 @ cc-python (pid=16744) priority=20
+[2026-10-23 14:32:46] 派单 t_d5fab87f @ cc-python (pid=25328) priority=18
+[2026-10-23 14:34:05] 派单 t_bbc3ab37 @ cc-python (pid=1972) priority=18
+[2026-10-23 14:40:40] 派单 t_d5fab87f @ cc-python (pid=27572) priority=18
+[2026-10-23 14:44:40] 派单 t_e4f7b35f @ cc-python (pid=30596) priority=16
+[2026-10-23 15:40:32] 派单 t_a5fe6f2d @ cc-python (pid=31748) priority=14
+[2026-10-23 15:54:32] 派单 t_9072829c @ cc-review (pid=33240) priority=12
+[2026-10-24 11:02:33] 派单 t_01e40c2f @ cc-python (pid=1384) priority=30
+[2026-10-24 11:18:36] 派单 t_1b13f4a1 @ cc-python (pid=9160) priority=30
+[2026-11-04 23:21:29] [dry-run] 会派 t_7ddad4f4 @ cc-python workdir=D:/hermes自动化/自动化/python
+[2026-11-09 00:05:11] 派单 t_dba6e837 @ cc-dev (pid=35444) priority=80
+[2026-11-09 00:11:12] 派单 t_01e40c2f @ cc-python (pid=10588) priority=30
+[2026-11-09 00:21:11] 派单 t_b91354e6 @ cc-python (pid=35008) priority=5
+[2026-11-09 18:26:58] 派单 t_b91354e6 @ cc-python (pid=15904) priority=5
+[2026-11-10 01:10:51] [dry-run] 会派 t_8a3aea26 @ hermes-coordinator workdir=D:/hermes自动化/自动化
+[2026-11-10 12:24:17] 派单 t_8a3aea26 @ cc-hermes (pid=4508) priority=90
+[2026-11-10 21:32:40] [dry-run] 会派 t_299d734b @ cc-python workdir=D:/hermes自动化/自动化/python
+[2026-11-10 21:32:40] [dry-run] 会派 t_daf2bda3 @ cc-review workdir=D:/hermes自动化/自动化
+[2026-11-10 21:32:40] [dry-run] 会派 t_b25f1be6 @ cc-pm workdir=D:/hermes自动化/自动化
+[2026-11-10 21:32:40] [dry-run] 会派 t_f7333a24 @ cc-ui workdir=D:/hermes自动化/自动化/ui
+[2026-11-10 21:32:47] 派单 t_299d734b @ cc-python (pid=20668) priority=60
+[2026-11-10 21:32:47] 派单 t_daf2bda3 @ cc-review (pid=12448) priority=55
+[2026-11-10 21:32:47] 派单 t_b25f1be6 @ cc-pm (pid=9008) priority=50
+[2026-11-10 21:32:47] 派单 t_f7333a24 @ cc-ui (pid=30856) priority=45
+[2026-11-10 22:07:37] 派单 t_299d734b @ cc-python (pid=26724) priority=60
+[2026-11-10 23:46:57] 派单 t_1d11a372 @ cc-python (pid=21640) priority=70
+[2026-11-10 23:46:57] 派单 t_df1c7e46 @ cc-dev (pid=35672) priority=0
+[2026-11-10 23:55:36] 派单 t_b175a1dc @ cc-review (pid=37264) priority=68
+[2026-11-10 23:55:36] 派单 t_b175a1dc @ cc-review (pid=37504) priority=68
+[2026-11-11 00:01:31] 派单 t_8b1d7da9 @ cc-python (pid=36380) priority=75
+[2026-11-11 00:01:36] 派单 t_8b1d7da9 @ cc-python (pid=37320) priority=75
+[2026-11-11 00:05:36] 派单 t_3f9d0c24 @ cc-python (pid=36084) priority=78
+[2026-11-11 00:23:40] 派单 t_8d24a43b @ cc-test (pid=37156) priority=1
+[2026-11-11 00:23:44] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-11 00:23:44] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-11 00:25:38] 派单 t_60c94da2 @ cc-pm (pid=31772) priority=80
+[2026-11-11 23:29:30] 派单 t_374e88ea @ cc-python (pid=22408) priority=82
+[2026-11-12 15:15:38] 派单 t_7f1aa319 @ cc-dev (pid=25668) priority=0
+[2026-11-12 17:18:14] 派单 t_7f1aa319 @ cc-dev (pid=14112) priority=0
+[2026-11-13 23:35:40] 派单 t_ecefbeaa @ cc-dev (pid=16088) priority=0
+[2026-11-13 23:51:39] 派单 t_bc6d8a7d @ cc-dev (pid=16704) priority=0
+[2026-11-14 00:07:39] 派单 t_bf00b461 @ cc-dev (pid=196) priority=0
+[2026-11-14 00:11:39] 派单 t_a5a2b704 @ cc-dev (pid=17328) priority=0
+[2026-11-14 21:49:59] 派单 t_a5a2b704 @ cc-dev (pid=8200) priority=0
+[2026-11-16 23:17:35] [dry-run] 会派 t_dcdba47d @ cc-dev workdir=D:/hermes自动化/自动化
+[2026-11-16 23:17:44] 派单 t_dcdba47d @ cc-dev (pid=32476) priority=95
+[2026-11-16 23:38:04] [dry-run] 会派 t_834e1f8b @ cc-opencode workdir=D:/hermes自动化/自动化
+[2026-11-16 23:38:13] 派单 t_834e1f8b @ cc-opencode (pid=28164) priority=95
+[2026-11-17 12:36:28] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-17 12:36:43] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-17 12:36:59] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-17 12:38:29] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-17 12:38:44] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-17 12:38:59] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-19 22:31:39] 派单 t_13dfba20 @ cc-python (pid=39300) priority=0
+[2026-11-19 22:35:38] 派单 t_13dfba20 @ cc-python (pid=1420) priority=0
+[2026-11-20 19:27:33] 派单 t_dc78b700 @ cc-python (pid=34032) priority=0
+[2026-11-26 20:27:49] 派单 t_29074950 @ cc-pm (pid=32104) priority=50
+[2026-11-26 20:41:49] 派单 t_29074950 @ cc-pm (pid=31584) priority=50
+[2026-11-26 20:45:50] 派单 t_cb31edb2 @ cc-python (pid=37452) priority=50
+[2026-11-26 20:49:49] 派单 t_f733604c @ cc-review (pid=24684) priority=50
+[2026-11-26 22:45:50] 派单 t_343ff5c2 @ cc-python (pid=39944) priority=0
+[2026-11-26 23:19:48] [dry-run] 会派 t_a8eefbdf @ cc-review workdir=D:/hermes自动化/自动化
+[2026-11-26 23:19:50] 派单 t_a8eefbdf @ cc-review (pid=41440) priority=0
+[2026-11-26 23:34:37] [dry-run] 会派 t_66f67117 @ cc-pm workdir=D:/hermes自动化/自动化
+[2026-11-26 23:34:52] 派单 t_66f67117 @ cc-pm (pid=42384) priority=0
+[2026-11-26 23:41:58] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-26 23:42:13] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-26 23:42:28] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-26 23:43:58] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-26 23:44:13] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-26 23:44:29] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-27 00:06:45] [dry-run] 会派 t_af6638cd @ cc-pm workdir=D:/hermes自动化/自动化
+[2026-11-27 00:06:57] 派单 t_af6638cd @ cc-pm (pid=3008) priority=0
+[2026-11-29 18:28:05] 派单 t_e4688904 @ cc-python (pid=3648) priority=0
+[2026-11-29 20:29:41] 派单 t_569d660f @ cc-python (pid=9936) priority=0
+[2026-11-29 21:35:45] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-29 21:36:00] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-29 21:36:15] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-29 21:36:30] 上一轮派单仍在进行（持锁未释放）→ 本轮跳过，等下一轮
+[2026-11-30 12:02:21] 派单 t_d0baefa1 @ cc-python (pid=9464) priority=0
+[2026-11-30 12:23:58] [dry-run] 会派 t_PATHCHECK @ cc-python workdir=D:/Hermes环境准备/AI漫剧制作-sync
+[2026-11-30 12:24:03] [dry-run] 会派 t_PATHCHECK2 @ cc-python workdir=D:/hermes自动化/自动化/python
+[2026-11-30 13:06:21] 派单 t_35cf3677 @ cc-python (pid=25104) priority=0
+[2026-11-30 19:42:37] 派单 t_5cda6a29 @ cc-python (pid=4824) priority=0
+[2026-12-02 14:35:02] 派单 t_93448b27 @ cc-python (pid=21424) priority=0
+[2026-12-02 18:03:17] 派单 t_064ef598 @ cc-python (pid=13784) priority=0
+[2026-12-02 18:45:05] ⚠️  跳过 t_bfa1eb6e：派单前复核状态为 'running'（已被认领/已完成/已阻塞）
+[2026-12-02 18:59:12] 派单 t_bfa1eb6e @ cc-python (pid=3332) priority=0
+
+== dispatch_state.json ==
+{"recent": {}, "fail": {}}
+== workers 最近8个输出文件 ==
+t_10139bb4.out	size=158042	mtime=2026-12-01T22:57:27
+t_8ae426a9.out	size=174907	mtime=2026-12-01T23:01:50
+t_bb738c3b.out	size=241777	mtime=2026-12-02T10:50:53
+t_93448b27.out	size=141292	mtime=2026-12-02T14:49:18
+t_69e491fa.out	size=159413	mtime=2026-12-02T17:27:17
+t_064ef598.out	size=247100	mtime=2026-12-02T18:21:24
+t_bfa1eb6e.out	size=122256	mtime=2026-12-02T19:10:37
+t_b3a2f43c.out	size=105688	mtime=2026-12-02T19:17:24
+
+== task_runs 表最近 20 条（修复版：原 runs 表不存在，实际表名为 task_runs）==
+task_runs 列: ['id', 'task_id', 'profile', 'step_key', 'status', 'claim_lock', 'claim_expires', 'worker_pid', 'worker_started_at', 'max_runtime_seconds', 'last_heartbeat_at', 'started_at', 'ended_at', 'outcome', 'summary', 'metadata', 'error']
+
+最近 20 条执行记录:
+(130, 't_af6638cd', 'cc-pm', None, 'done', 'DESKTOP-UMADHAV:19736', None, None, None, None, None, 1795709222, 1795709357, 'completed', '子员工(cc-pm) 完成', None, None)
+(129, 't_66f67117', 'cc-pm', None, 'done', 'DESKTOP-UMADHAV:42696', None, None, None, None, None, 1795707298, 1795707924, 'completed', 'produced|新判产⓪闸门通过:产出REV-302-CONT-20261126-v1.md真实存在10159B/83行|提交d71f6b3已push|四类结论齐全逐镜带出处|worker因app中断停在running由协调者收尾complete', None, None)
+(128, 't_a8eefbdf', 'cc-review', None, 'done', 'DESKTOP-UMADHAV:41880', None, None, None, None, None, 1795706395, 1795706847, 'completed', '子员工(cc-review) 完成', None, None)
+(127, 't_343ff5c2', 'cc-python', None, 'done', 'DESKTOP-UMADHAV:40660', None, None, None, None, None, 1795704356, 1795704539, 'completed', '子员工(cc-python) 完成', None, None)
+(126, 't_f733604c', 'cc-review', None, 'completed', None, None, None, None, None, None, 1795697909, 1795697909, 'completed', '监工一审确认：8+1条逐条通过且有镜号证据，报告已产出；包装器因WF_REPO与报告仓库错配误判零产出，手工complete，未增加模型调用', None, None)
+(125, 't_f733604c', 'cc-review', None, 'blocked', 'DESKTOP-UMADHAV:38584', None, None, None, None, None, 1795697395, 1795697891, 'blocked', '⚠️ 产出校验未通过（疑似假 done）：[card_produce_check] verdict=EMPTY 零产出（本卡文件域内 HEAD 与工作区均无变化；文件域=未声明（不限制））且非验证型卡 → 疑似假 done', None, None)
+(124, 't_cb31edb2', 'cc-python', None, 'completed', None, None, None, None, None, None, 1795697357, 1795697357, 'completed', '监工一审确认：报告已产出且6项计算齐全（JSON合法/28字段100%/7镜/平均2.43s达标/CSV27列/与剧本一致）；包装器因WF_REPO与报告仓库错配误判零产出，手工complete，未增加模型调用', None, None)
+(123, 't_cb31edb2', 'cc-python', None, 'blocked', 'DESKTOP-UMADHAV:23168', None, None, None, None, None, 1795697155, 1795697304, 'blocked', '⚠️ 产出校验未通过（疑似假 done）：[card_produce_check] verdict=EMPTY 零产出（本卡文件域内 HEAD 与工作区均无变化；文件域=未声明（不限制））且非验证型卡 → 疑似假 done', None, None)
+(122, 't_29074950', 'cc-pm', None, 'done', 'DESKTOP-UMADHAV:20156', None, None, None, None, None, 1795696914, 1795697029, 'completed', '子员工(cc-pm) 完成', None, None)
+(121, 't_29074950', 'cc-pm', None, 'blocked', 'DESKTOP-UMADHAV:20640', None, None, None, None, None, 1795696075, 1795696310, 'blocked', '子员工(cc-pm) 失败 exit=1，详见 worker 日志', None, None)
+(120, 't_c9cfa146', 'cc-python', None, 'blocked', 'DESKTOP-UMADHAV:36880', None, None, None, None, None, 1795174293, 1795174771, 'blocked', '子员工(cc-python) 失败 exit=1，详见 worker 日志', None, None)
+(119, 't_dc78b700', 'cc-python', None, 'done', 'DESKTOP-UMADHAV:23384', None, None, None, None, None, 1795174059, 1795174780, 'completed', '子员工(cc-python) 完成', None, None)
+(118, 't_f795411e', 'cc-dev', None, 'done', 'DESKTOP-UMADHAV:35068', None, None, None, None, None, 1795173893, 1795174179, 'completed', '子员工(cc-dev) 完成', None, None)
+(117, 't_2703c7de', 'default', None, 'done', 'DESKTOP-UMADHAV:18624', None, None, None, None, 1795010663, 1795009007, 1795010700, 'completed', '已交付《回声公寓》EP01 前30秒竖屏样片：720x1280/25fps/24.8s/faststart，6镜，硬字幕正常。骨架自检 28/0（原11/15）。技能补 scripts/make_film.py 端到端生产主线（分镜表驱动，已复现验证）。muse.ai 按要求留空。成片：07_最终成片/回声公寓_EP01_样片_v01.mp4', None, None)
+(116, 't_bc6d8a7d', 'cc-dev', None, 'completed', None, None, None, None, None, None, 1794899476, 1794899476, 'completed', '验收通过：github-trend-monitor 日报生成器+SimSender 模拟端到端+blockers 清单，9项测试全绿、离线demo跑通，提交e028eb3', '{"verified_by": "hermes-coordinator", "tests": "9/9 unittest OK", "demo": "offline end-to-end OK", "commit": "e028eb3", "real_send": "blocked (as designed, not claimed)"}', None)
+(115, 't_834e1f8b', 'cc-opencode', None, 'done', 'DESKTOP-UMADHAV:32496', None, None, None, None, None, 1794843498, 1794843555, 'completed', '子员工(cc-opencode) 完成', None, None)
+(114, 't_dcdba47d', 'cc-dev', None, 'done', 'DESKTOP-UMADHAV:28248', None, None, None, None, None, 1794842270, 1794842321, 'completed', '子员工(cc-dev) 完成', None, None)
+(113, 't_03167607', 'cc-dev', None, 'done', 'DESKTOP-UMADHAV:20680', None, None, None, None, None, 1794756449, 1794756932, 'completed', '子员工(cc-dev) 完成', None, None)
+(112, 't_a5a2b704', 'cc-dev', None, 'completed', None, None, None, None, None, None, 1794665193, 1794665193, 'completed', '实测完成：agent-desktop snapshot 微信主窗口 ref_count=18，仅暴露登录屏外壳控件，对话区 MMUIRenderSubWindowHW 自绘表面不可读 → 无障碍树方案无法读取微信聊天内容，Everywhere 接入微信不可行，维持 OCR+剪贴板（wechat-pc-automation）路线。证据已贴评论。注：子员工 cc-dev 两次撞 WF_WORKER_TIMEOUT=900 (exit=124) 超时（t1 humanizer 同因），本卡实测由主Agent直接执行。', None, None)
+(111, 't_ecefbeaa', 'cc-dev', None, 'completed', None, None, None, None, None, None, 1794664523, 1794664523, 'completed', 'agent-desktop 已安装并注册为 Hermes MCP（hermes mcp test 验证 Connected 976ms / 67 tools）。它不依赖独立大模型，由驱动它的 Hermes 模型（本地 magpie 路由 DeepSeek V4.1 Flash，小/快模型）提供推理，故『接小模型跑起来』已达成。humanizer 本体 exe 已装（C:/Users/admin/AppData/Local/Programs/Humanizer/Humanizer.exe），但其 10GB GGUF 模型按用户决定跳过。原 blocked 因 10GB 下载撞 WF_WORKER_TIMEOUT=900，现已不需该下载。后续若需离线文本改写，可改下更小档 q4(~7.6GB) 走 hf-mirror 免 VPN。', None, None)
+
+当前 status=running 的卡: []
+
+== 长期 blocked 卡 t_c9cfa146 ==
+('t_c9cfa146', 'wb-proxy 接入视频生成 /v1/videos + 国内版账号路由', '2026-11-20 19:30:48')
+
+备注: 蓝图背景所指三类故障——(1)放行失败 releases 不回滚、(2)执行记录挂 running、(3)worker 迭代用完卡 blocked——相关原始证据分别为: 12(C12 releases 段)/本文件 runs 段/t_c9cfa146 与 dispatch.log '持锁未释放跳过' 行。
